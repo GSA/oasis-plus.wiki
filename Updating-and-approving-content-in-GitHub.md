@@ -13,16 +13,18 @@ In this example, I copied the text `This suite of contracts'. I can then use the
 
 > ❗ When you search, make sure to wrap the text in quotes and select `Search in this repository`.
 
+
 ![Screenshot with the words This suite of contracts in quotes in the search field](https://github.com/GSA/oasis-plus/assets/147205892/a9b39d46-5ea3-46c2-b7e2-6cf959f04534)
 
 If you selected `Search in this repository`, you should get a result with the content file you're looking for, which you can then click on to go directly to that content file.
+
 
 ![Screenshot with search results for the words searched](https://github.com/GSA/oasis-plus/assets/147205892/ae0f1f3a-7fe7-4f05-9d3d-708aed3c3486)
 
 So you have that option! But if you need to make more significant changes, you'll want to know how the content is organized and structured.
 
 ### Content structure
-When you go to the main [GitHub repository](https://github.com/GSA/smartpay-website), you'll see a series of files and directories (folders).
+When you go to the main [GitHub repository](https://github.com/GSA/oasis-plus), you'll see a series of files and directories (folders).
 
 Most of these files and folders are used for the code and configuration of the website, but one folder houses just about everything you'll need to edit and add content on the website.
 
@@ -30,6 +32,10 @@ Most of these files and folders are used for the code and configuration of the w
 The `src` folder contains all of the content on the site (with the exception of `public`, which we'll come back to later).
 
 When you select the `src` folder, you'll see yet more folders! One of those folders is the helpfully titled `content` folder. You can probably guess where this is going!
+
+**(start)**
+
+**[IMAGE]**
 
 ![Files and folders in a GitHub repository, with assets, components, config, content, data, layouts, pages, and plugins directories, with the content directory highlighted](https://github.com/GSA/smartpay-website/assets/32855580/0e150f7d-5983-4422-a1e3-46283c888fce)
 
