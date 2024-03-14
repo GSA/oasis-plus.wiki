@@ -277,6 +277,11 @@ In markdown, you'll be able to use a slightly simpler syntax:
 
 > ❗ Try to use a consistent format for file names. Starting with a year, for example, helps organize the files in the repository, making them easier to find and more intuitive for users. Avoid spaces in your file names, and try to only keep the most recent and relevant version of the document (replace and old version with a new version instead of keeping both, if you can). Come up with a simple naming format for the team that works for you and for users, or adopt the filename format we've used so far.
 
+## Approving content
+
+Lorem ispum add things in
+
+
 ## Conclusion
 
 You're doing a great job! Congratulations for making it this far! 🎉 🍾 
