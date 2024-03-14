@@ -18,6 +18,7 @@
   - [Editing content](https://github.com/GSA/smartpay-website/wiki/Finding,-editing,-and-adding-content#editing-content)
     - [The anatomy of a content file](https://github.com/GSA/smartpay-website/wiki/Finding,-editing,-and-adding-content#the-anatomy-of-a-content-file)
   - [Images and documents](https://github.com/GSA/smartpay-website/wiki/Finding,-editing,-and-adding-content#images-and-documents)
+  - [Approving content](https://github.com/GSA/smartpay-website/wiki/Finding,-editing,-and-adding-content#approving-content)
   - [Conclusion](https://github.com/GSA/smartpay-website/wiki/Finding,-editing,-and-adding-content#conclusion)
 
 ### Design
