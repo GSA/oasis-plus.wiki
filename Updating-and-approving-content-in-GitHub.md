@@ -5,21 +5,19 @@ Unlike many websites, this site doesn't have a conventional content management s
 It's important to know where content lives in the file system, but if you just need to make a quick page edit, there's a cheat!
 
 ### The cheat 😏
-Let's say you want to make a change on an existing page, for example _How GSA SmartPay® Works_. You can select a line of text from that page (try to use text unique to that page).
+Let's say you want to make a change on an existing page, for example _About OASIS+_. You can select a line of text from that page (try to use text unique to that page).
 
-![A screenshot of GSA SmartPay, with the text How GSA SmartPay works and the highlighted line Agencies/organizations issue a task order](https://github.com/GSA/smartpay-website/assets/32855580/95e6196f-2d8d-4619-91f9-817f8c6cc809)
+![A screenshot of GSA OASIS+ page, with the text About OASIS+ and the highlighted line This suite of contracts](https://github.com/GSA/oasis-plus/assets/147205892/b79f96c5-251a-4d45-bba8-70383437ba8c)
 
-In this example, I copied the text `Agencies/organizations issue a task order`.
-
-I can then use the GitHub search with that text (wrapped in quotes) to find the file that contains it.
+In this example, I copied the text `This suite of contracts'. I can then use the GitHub search with that text (wrapped in quotes) to find the file that contains it.
 
 > ❗ When you search, make sure to wrap the text in quotes and select `Search in this repository`.
 
-<img width="1089" alt="Screenshot with the words Agencies/organizations issue a task order in quotes in the search field" src="https://github.com/GSA/smartpay-website/assets/32855580/c85eef5e-93ed-4834-9ae6-5941a2d3004f">
+![Screenshot with the words This suite of contracts in quotes in the search field](https://github.com/GSA/oasis-plus/assets/147205892/a9b39d46-5ea3-46c2-b7e2-6cf959f04534)
 
 If you selected `Search in this repository`, you should get a result with the content file you're looking for, which you can then click on to go directly to that content file.
 
-<img width="1120" alt="Screenshot with src/content/how-it-works/index.mdx file with the search text highlighted" src="https://github.com/GSA/smartpay-website/assets/32855580/3241f244-fdad-4fad-833b-24e6bd7c37f3">
+![Screenshot with search results for the words searched](https://github.com/GSA/oasis-plus/assets/147205892/ae0f1f3a-7fe7-4f05-9d3d-708aed3c3486)
 
 So you have that option! But if you need to make more significant changes, you'll want to know how the content is organized and structured.
 
