@@ -1,6 +1,10 @@
 ## What to know about updating plain text content
 Unlike many websites, this site doesn't have a conventional content management system; instead, it's built with a [static-site generator](https://en.wikipedia.org/wiki/Static_site_generator). There are advantages and disadvantages to this approach. On the one hand, static-site generation is simpler and more secure, with fewer moving parts (for one, it doesn't have a database). On the other hand, content is in plain-text files (usually in [markdown](https://en.wikipedia.org/wiki/Markdown) format), and can be difficult to find if you're not used to this type of codebase.
 
+
+[ADD IN DIAGRAM OF WORKFLOW]
+
+
 ## Finding content
 It's important to know where content lives in the file system, but if you just need to make a quick page edit, there's a cheat!
 
@@ -68,9 +72,9 @@ So if you want to edit a line of text on the How OASIS+ compares to OASIS Legacy
 > ❗ Any file called `index.md` is ✨special✨. Basically a file with the name `index` is the _landing page_ for that section. So in the `about` section, the page will be at `gsa.gov/oasis-plus/about`, while How OASIS+ compares to OASIS will be at `gsa.gov/oasis-plus/about/oasis-plus-comparison`.
 
 ### The other folders...
-You may have noticed there are more folders here than sections of the website. That's because some folders have content that supports other content (e.g. `state-taxes` contains individual state tax pages), while another—`nav`—contains a file that drives the website's navigation.
+You may have noticed there are more folders here than sections of the website. That's because some folders have content that supports other content e.g.,`nav` contains a file that drives the website's navigation.
 
-> ❗ We won't cover this here in detail, but markdown files aren't sufficient by themselves to create pages on the website. The markdown files need an astro `page` to go into. The [`pages` folder](https://github.com/GSA/smartpay-website/tree/staging/src/pages) is located in the `src` directory, and each `page` basically pulls in the markdown content and presents it as a webpage. You'll only need to worry about `pages` if you create an entirely new section of the website. If you create a new page in an existing section (e.g. `how-it-works`), the markdown page will automatically become a page on the site. Pages are more complicated than markdown files, and you may want to consult an engineer to build or modify a page.
+> ❗ We won't cover this here in detail, but markdown files aren't sufficient by themselves to create pages on the website. The markdown files need an astro `page` to go into. The [`pages` folder](https://github.com/GSA/oasis-plus/tree/staging/src/pages) is located in the `src` directory, and each `page` basically pulls in the markdown content and presents it as a webpage. You'll only need to worry about `pages` if you create an entirely new section of the website. If you create a new page in an existing section (e.g. `about`), the markdown page will automatically become a page on the site. **Note: Pages are more complicated than markdown files. We strongly advise consulting an engineer if you want to build a new page or modify a page beyond copy edits. **
 
 ## Editing content
 Now that you know how to find content, here's how you make changes!
@@ -78,7 +82,7 @@ Now that you know how to find content, here's how you make changes!
 ### The anatomy of a content file
 As mentioned, most of the content on the site is in markdown format. Markdown is a simplified version of HTML. If you need a markdown refresher, you can always check out the [GitHub markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)!
 
-Markdown files are pretty straight forward, but because some pages are built differently than others, the format might change slightly from file to file.
+Markdown files are pretty straight-forward, but because some pages are built differently than others, the format might change slightly from file to file.
 
 #### Front matter
 Markdown files begin with "front matter". Front matter is essentially content metadata. It can also contain elements that might need specific styling or formatting, or content that is used in other places (such as the `meta` description, which is used by search engines).
@@ -87,18 +91,13 @@ Front matter looks like this:
 
 ```
 ---
-title: Business Lines
-description: "GSA SmartPay business lines include purchase, travel, fleet, tax advantage, and integrated."
-intro: "There are several business lines associated with the GSA SmartPay® program."
-order: 2
+title: How OASIS+ compares to OASIS legacy
+description: "OASIS+ builds on the success of OASIS, while expanding and streamlining its features. Learn more about how OASIS+ compares to its predecessor."
+intro: 
+order: 4
 category: about
 tags:
-  - account
-  - purchase
-  - travel
-  - fleet
-  - tax advantage
-  - integrated
+  
 ---
 ```
 This format is called [YAML](https://en.wikipedia.org/wiki/YAML), and you'll see it elsewhere in the codebase. It uses `key:value` pairs to define variables that can be used in various ways.
@@ -114,98 +113,15 @@ Here's what they do:
 | `category`      | the 'group' the content belongs to — not currently used (but could be)      |
 | `tags`          | used for taxonomy to tag related content — not currently used (but could be)     |
 
-You'll notice that neither `category` nor `tags` are currently used for any site functionality. We added these so that you _could_ use them if you wanted to. They can be used to show all content with certain tags. For example, you could use them to build a page that shows all content tagged with `travel` (regardless of where the content "lives" on the site). Or you could use them to filter audits by agency (since each audit has a tag indicating the agency to which the audit applies). Again, you don't have to worry about these right now, but if you add new pages, I suggest adding them, just so you have the option to use them down the road.
+You'll notice that neither `category` nor `tags` are currently used for any site functionality. We added these so that you _could_ use them if you wanted to. They can be used to show all content with certain tags. For example, you could use them to build a page that shows all content tagged with `sellers` (regardless of where the content "lives" on the site). Or you could use them to filter content. Again, you don't have to worry about these right now, but if you add new pages, you may want to consider it.
 
 > ❗ Technically, you _can_ publish a page without front matter, but it would be a mess. Without a title, it won't show up in navigation, and it won't have an page title (`h1`), which will result in accessibility errors. If you want to publish a new page, it needs to have front matter for the site to work properly!
 
-##### Pages with different front matter
+All current pages have the front matter described above. In the future, you may have pages with different types of front matter.
 
-While most pages will have the front matter you see above ☝️, some pages have different front matter. The most complex version of this is state taxes.
+#### Page copy 
 
-In order for state tax pages to use the same layout and structure, much of the variability of the content and design elements is driven by the front matter. Here's an example:
-
-```
----
-name: Arizona
-contact:
-  link: https://azdor.gov/
-  name: Arizona Department of Revenue
-  phone: 602-255-3381
-summary:
-- icon: highlight_off
-  text: Individually billed accounts (IBA) <b>are not</b> exempt from state use tax.
-- icon: highlight_off
-  text: IBAs <b>are not</b> exempt from transaction privilege tax.
-- icon: check_circle_outline
-  text: Centrally billed accounts (CBA) <b>are</b> exempt from state use tax.
-- icon: error_outline
-  text: CBAs <b>may not be</b> exempt from transaction privilege tax.
-updated: 2023-02-15
----
-```
-
-Let's go through these by first looking at the rendered page elements.
-
-<img width="664" alt="A screenshot of Arizona Tax Information with a block of content showing two red icons with Individually billed accounts are not exempt from state use tax and IBAs are not exempt from transaction privilege tax, a green check followed by centrally billed accounts are exempt from state use tax, and an exclamation mark with CBAs may not be exempt from transaction privilege tax" src="https://github.com/GSA/smartpay-website/assets/32855580/1e49554e-d141-409a-b23d-b51fd1329a40">
-
-<img width="563" alt="Screenshot of point of content with Arizona Department of Revenue and phone number, with updated and date line" src="https://github.com/GSA/smartpay-website/assets/32855580/0589f31e-e55d-4aa9-97c7-dbae8d76c7c8">
-
-Both of these sections are controlled by the front matter. The contact information is listed first in the front matter, so let's start there (even though the contact section is at the bottom of the page).
-
-The page template looks for the contact information and places it on the page. So `link`, `name`, and `phone` from the front matter will populate under the contact section on the page. Pretty self explanatory!
-
-Let's dig into the `summary` section. Basically, the page template for state tax information will populate this section if the `summary` key is present in the front matter. Since every state and territory page has content for this section, this block will display on every tax page, so long as `summary` is present in the front matter. Here's an example from Arizona:
-
-```
-summary:
-- icon: highlight_off
-  text: Individually billed accounts (IBA) <b>are not</b> exempt from state use tax.
-- icon: highlight_off
-  text: IBAs <b>are not</b> exempt from transaction privilege tax.
-- icon: check_circle_outline
-  text: Centrally billed accounts (CBA) <b>are</b> exempt from state use tax.
-- icon: error_outline
-  text: CBAs <b>may not be</b> exempt from transaction privilege tax.
-```
-
-The `summary` is an "object", which basically just means it has other `key:value` pairs associated with it. Let's go through them.
-
-| Key     | Description |
-| ----------- | ----------- |
-| `icon`      | Picks the USWDS icon to associate with the text. The names here, while not always descriptive, are [those used by USWDS](https://designsystem.digital.gov/components/icon/).   |
-| `text`      | The text that accompanies each icon   |
-
-> ❗ Front matter is in YAML format, which is highly sensitive to spacing (indentation). If a line is indented two spaces, you _must_ retain those two spaces for the website to build properly. If a line has a hyphen, you should retain that hyphen in your edit.
-
-For the purposes of icon use on individual state tax pages, the website is designed to use three options (approximated here with emojis):
-
-| Icon style  | `icon` name | Purpose     |
-| ----------- | ----------- | ----------- |
-| ✅          | `check_circle_icon`    |   Indicates tax exemption (doesn't require action from the user)    |
-| ❌          | `highlight_off`        |   Indicates an account _is not_ exempt from a given tax   |
-| ⚠️          | `error_outline`    |   Indicates an account _may not be_ exempt from a given tax, or the state has an additional tax or form   |
-
-> ❗ Front matter often uses straight quotation marks (`""`) for programming purposes. Basically, the quotes are important for indicating text that should be treated as a "string" of text (instead of instructions or operators). This means quotations can be tricky in front matter. If a front matter entry has quotations around it already, it's safest to keep them there (even if you change the text in between the quotes). If you find the need to use quotation marks in the text of the front matter, straight quotes (the default on your keyboard) will cause problems, since the code can no longer tell the difference between the quotes it needs and the quotes you're using in the text. For this reason, it's best to use _curly_ or so-called _smart_ quotes (“”) if you need to use quotes in the text itself. Curly quotes have the added benefit of making the text easier to read.
-
-> The website will automatically convert straight quotes (and apostrophes) to curly counterparts in most areas of the website, but double quotes in the front matter is the one place that the site code won't be able to properly convert them. If you want to use double quotation marks in the front matter, use this key to create curly quotes instead of straight quotes:
-
-| Special character    | Windows     | Mac         | HTML |
-| ----------- | ----------- | ----------- | ----------- |
-| Opening single quote (‘) | `alt 0145` | `option + ]` | `&lsquo;` |
-| Closing single quote (’) | `alt 0146` | `option, shift + ]` | `&rsquo;` |
-| Opening double quotes (“) | `alt 0147` | `option + [` | `&ldquo;` |
-| Closing double quotes (”) | `alt 0148` | `option, shift + [` | `&rdquo;` |
-
-> So for example, if you're on Windows and want to place opening double quotes, hold down `alt` while typing `0147` to generate `“`.
-
-##### Date format
-You'll notice the date format in the front matter is different that what ends up on the rendered webpage. For example, the front matter for Arizona above has the `updated` key with the date formatted as `2023-02-15`. The code for the site will automatically reformat the date and display it at the bottom of each state tax page. In the case of Arizona, it displays as “Updated February 15, 2023”. While this reformatting happens automatically for you, the website code expects a specific format in the front matter for it to work properly, so use the `year-month-day` format when you update the, er, updated date!
-
-## Images and documents
-
-You'll need to add or replace images and documents at some point. Images are slightly more complicated in this tech stack than are PDFs (for example), but we'll cover both here.
-
-> ❗ Remember that images are inherently visual, and consequently are difficult to make accessible for all users. Use discretion when deciding to use images, and try not to use images for decorative purposes only. Always write descriptive `alt` text that describes the visual characteristics of the image as if you were describing the image to someone over the phone (someone who can't see it). Likewise, PDFs don't display well on phones and are inherently less accessible (because they don't have a predictable content structure; don't display well on all devices; and are usually larger in size than a webpage with the same content).
+[write up stuff about how to update content]
 
 ### Images
 
