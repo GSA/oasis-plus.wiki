@@ -1,6 +1,13 @@
 ## What to know about updating plain text content
 Unlike many websites, this site doesn't have a conventional content management system; instead, it's built with a [static-site generator](https://en.wikipedia.org/wiki/Static_site_generator). There are advantages and disadvantages to this approach. On the one hand, static-site generation is simpler and more secure, with fewer moving parts (for one, it doesn't have a database). On the other hand, content is in plain-text files (usually in [markdown](https://en.wikipedia.org/wiki/Markdown) format), and can be difficult to find if you're not used to this type of codebase.
 
+## Summary - GO BACK TO THIS AFTER SPECCING OUT THE WHOLE PROCESS
+
+1. Find the content you need to update in the code repository.
+2. Make your copy, image, or document changes. For more complex updates, reach out to the engineering team. 
+3. Commit your changes to a branch preview and assign a reviewer. 
+4. If everything looks good, the reviewer will approve your changes and merge them to to main. 
+5. Changes will appear on website.
 
 [ADD IN DIAGRAM OF WORKFLOW]
 
@@ -93,10 +100,7 @@ Front matter looks like this:
 ---
 title: How OASIS+ compares to OASIS legacy
 description: "OASIS+ builds on the success of OASIS, while expanding and streamlining its features. Learn more about how OASIS+ compares to its predecessor."
-intro: 
 order: 4
-category: about
-tags:
   
 ---
 ```
@@ -120,6 +124,10 @@ You'll notice that neither `category` nor `tags` are currently used for any site
 All current pages have the front matter described above. In the future, you may have pages with different types of front matter.
 
 #### Page copy 
+
+Locate the page you wish to update in the repository. Let's go back to the page we found, How OASIS+ compares to OASIS Legacy.
+
+
 
 [write up stuff about how to update content]
 
