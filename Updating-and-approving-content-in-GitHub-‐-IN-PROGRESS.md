@@ -33,11 +33,9 @@ The `src` folder contains all of the content on the site (with the exception of 
 
 When you select the `src` folder, you'll see yet more folders! One of those folders is the helpfully titled `content` folder. You can probably guess where this is going!
 
-**(start)**
+![Files and folders in a GitHub repository, with the src directory highlighted](https://github.com/GSA/oasis-plus/assets/147205892/db674cb4-a292-4747-9d79-3982a10bdae9)
 
-**[IMAGE]**
-
-![Files and folders in a GitHub repository, with assets, components, config, content, data, layouts, pages, and plugins directories, with the content directory highlighted](https://github.com/GSA/smartpay-website/assets/32855580/0e150f7d-5983-4422-a1e3-46283c888fce)
+![Files and folders in a GitHub repository, with assets, components, config, content, data, layouts, pages, and plugins directories, with the content directory highlighted](https://github.com/GSA/oasis-plus/assets/147205892/8e6ca663-cab8-4d75-90ba-27d9bbe1878b)
 
 ### The `content` folder
 Almost everything you need to edit is in this folder, and almost everything is in markdown format.
@@ -48,36 +46,26 @@ As of the time of writing, the `content` directory has 14 subfolders:
 
 📁 `content`
 - 📁 `about`
-- 📁 `audits`
+- 📁 `buyers-guide`
 - 📁 `contact`
-- 📁 `faq`
-- 📁 `how-it-works`
-- 📁 `merchants`
+- 📁 `data`
+- 📁 `events-training`
 - 📁 `nav`
-- 📁 `policies-and-audits`
-- 📁 `publications`
 - 📁 `resources`
-- 📁 `smartbulletins`
-- 📁 `smarttax`
-- 📁 `stakeholders`
-- 📁 `state-taxes`
+- 📁 `sellers-guide`
 
 This content structure mostly resembles the navigation structure presented to users on the website. Consequently, if you open the `about` folder, you'll see the content files in that section of the website.
 
 📁 `content`
 - 📁 `about`
-  - 📄 `benefits.md`
-  - 📄 `business-lines.mdx`
+  - 📄 `domains-labor-categories`
+  - 📄 `contract-families.mdx`
   - 📄 `index.md`
-  - 📄 `logos.mdx`
-  - 📄 `master-contract.md`
-  - 📄 `refunds.md`
-  - 📄 `statistics.md`
-  - 📄 `strategic-payment-solutions.md`
+  - 📄 `oasis-plus-comparison.mdx`
 
-So if you want to edit a line of text on the Business Lines page, you found the right place! Click on the filename to get to the page content!
+So if you want to edit a line of text on the How OASIS+ compares to OASIS Legacy page, you found the right place! Click on the filename (oasis-plus-comparison.mdx) to get to the page content!
 
-> ❗ Any file called `index.md` is ✨special✨. Basically a file with the name `index` is the _landing page_ for that section. So in the `about` section, the page will be at `smartpay.gsa.gov/about`, while Business Lines will be at `smartpay.gsa.gov/about/business-lines`
+> ❗ Any file called `index.md` is ✨special✨. Basically a file with the name `index` is the _landing page_ for that section. So in the `about` section, the page will be at `gsa.gov/oasis-plus/about`, while How OASIS+ compares to OASIS will be at `gsa.gov/oasis-plus/about/oasis-plus-comparison`.
 
 ### The other folders...
 You may have noticed there are more folders here than sections of the website. That's because some folders have content that supports other content (e.g. `state-taxes` contains individual state tax pages), while another—`nav`—contains a file that drives the website's navigation.
