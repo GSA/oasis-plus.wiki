@@ -53,7 +53,7 @@ Almost everything you need to edit is in this folder, and almost everything is i
 
 > ❗️You'll notice two types of markdown files in the content subdirectories: `.md` and `.mdx`. These are _both_ markdown file formats, and are identical in most ways. The only difference is that `.mdx` can use [astro components](https://docs.astro.build/en/core-concepts/astro-components/) _in the markdown_. If a content file is in `.mdx` format, it probably uses a component. We'll cover components later on.
 
-As of the time of writing, the `content` directory has 14 subfolders:
+As of the time of writing, the `content` directory has eight subfolders:
 
 📁 `content`
 - 📁 `about`
@@ -112,12 +112,8 @@ Here's what they do:
 | ----------- | ----------- |
 | `title`         | used to create the `heading 1` on the webpage (and the `title` tag in the page's metadata)     |
 | `description`   | used to populate the page's `meta` tag for search engine optimization      |
-| `intro`         | used for the opening paragraph on some pages, which is slightly larger and a different color than the rest of the text |
 | `order`         | controls the order of the page in the side navigation     |
-| `category`      | the 'group' the content belongs to — not currently used (but could be)      |
-| `tags`          | used for taxonomy to tag related content — not currently used (but could be)     |
 
-You'll notice that neither `category` nor `tags` are currently used for any site functionality. We added these so that you _could_ use them if you wanted to. They can be used to show all content with certain tags. For example, you could use them to build a page that shows all content tagged with `sellers` (regardless of where the content "lives" on the site). Or you could use them to filter content. Again, you don't have to worry about these right now, but if you add new pages, you may want to consider it.
 
 > ❗ Technically, you _can_ publish a page without front matter, but it would be a mess. Without a title, it won't show up in navigation, and it won't have an page title (`h1`), which will result in accessibility errors. If you want to publish a new page, it needs to have front matter for the site to work properly!
 
@@ -125,8 +121,36 @@ All current pages have the front matter described above. In the future, you may 
 
 #### Page copy 
 
-Locate the page you wish to update in the repository. Let's go back to the page we found, How OASIS+ compares to OASIS Legacy.
+Locate the page you wish to update in the repository. Let's go back to How OASIS+ compares to OASIS Legacy.
 
+
+1. Access your file. 
+
+![Files and folders in a GitHub repository, with assets, components, config, content, data, layouts, pages, and plugins directories, with the content directory highlighted](https://github.com/GSA/oasis-plus/assets/147205892/8e6ca663-cab8-4d75-90ba-27d9bbe1878b)
+
+
+
+![Folders in a GitHub repository with the about folder highlighted](https://github.com/GSA/oasis-plus/assets/147205892/4c1c30a3-beec-45ea-b2e0-23dfa7f7d618)
+
+
+![Folders in a GitHub repository with the How OASIS+ compares to OASIS Legacy folder highlighted](https://github.com/GSA/oasis-plus/assets/147205892/8d16f822-70d8-4f8f-bcad-fe1ca67f3048)
+
+
+
+2. Make your updates and commit them.
+
+* Click the pencil icon to edit the file. 
+
+![The How OASIS+ compares to OASIS Legacy page code in the GitHub view interface, with the edit symbol highlighted](https://github.com/GSA/oasis-plus/assets/147205892/7519d5e6-6933-4a9b-a4b4-1f8ae82eaa1e)
+
+* Make your copy edits. In this case, we're changing "The OASIS+ family of contracts builds on the success of the OASIS and OASIS Small Business or OASIS SB contracts, offering federal agencies access to highly qualified contractors for their comprehensive and complex non-IT services solutions worldwide." to "The OASIS+ family of contracts builds on the success of the OASIS and **OASIS Small Business (OASIS SB)** contracts, offering federal agencies access to highly qualified contractors for their comprehensive and complex non-IT services solutions worldwide."
+
+* Commit your changes. After you make a change, you should see the "Commit changes" button become active.
+
+![The How OASIS+ compares to OASIS Legacy page code in the GitHub edit interface](https://github.com/GSA/oasis-plus/assets/147205892/89c48cd7-b11e-411d-9337-4cf0a56a4971)
+
+
+![The Commit changes modal](https://github.com/GSA/oasis-plus/assets/147205892/5b874632-1aaa-4db1-a22b-6399cc41327e)
 
 
 [write up stuff about how to update content]
