@@ -1,4 +1,4 @@
-_Last updated March 19, 2024. _
+Last updated March 19, 2024.
 
 Product framing is the process of creating a narrative to communicate your story, strategy, and scope with a project team and the broader audience. This document should be updated as the work evolves.
 
