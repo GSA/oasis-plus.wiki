@@ -25,7 +25,7 @@
 * [User research](https://github.com/GSA/oasis-plus/wiki/User-Research)
  
 ### Design
-* [SmartPay Program Site Design System](https://github.com/GSA/smartpay-website/wiki/Design-System) 
+* [Design files](https://github.com/GSA/oasis-plus/wiki/Design files) 
 
 ### Code Review
 * [PR review process](https://github.com/GSA/smartpay-website/wiki/Code-Review-(PR)-process)
