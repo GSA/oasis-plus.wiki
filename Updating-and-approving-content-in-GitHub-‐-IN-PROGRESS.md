@@ -121,29 +121,35 @@ All current pages have the front matter described above. In the future, you may 
 
 #### Page copy 
 
-Locate the page you wish to update in the repository. Let's go back to How OASIS+ compares to OASIS Legacy.
+Locate the page you wish to update in the repository. We're going to make a real change: some requested updates to the Announcements and upcoming dates area on the Buyers' Guide page.
 
 
 1. Access your file. 
 
-![Files and folders in a GitHub repository, with assets, components, config, content, data, layouts, pages, and plugins directories, with the content directory highlighted](https://github.com/GSA/oasis-plus/assets/147205892/8e6ca663-cab8-4d75-90ba-27d9bbe1878b)
+![Files and folders in a GitHub repository, with the buyers guide folder highlighted](https://github.com/GSA/oasis-plus/assets/147205892/cb4eb7d5-3e63-4269-be64-df140b8dcd13)
 
 
-
-![Folders in a GitHub repository with the about folder highlighted](https://github.com/GSA/oasis-plus/assets/147205892/4c1c30a3-beec-45ea-b2e0-23dfa7f7d618)
-
-
-![Folders in a GitHub repository with the How OASIS+ compares to OASIS Legacy folder highlighted](https://github.com/GSA/oasis-plus/assets/147205892/8d16f822-70d8-4f8f-bcad-fe1ca67f3048)
-
-
+![Files and folders in a GitHub repository, with the index file highlighted](https://github.com/GSA/oasis-plus/assets/147205892/b86ff04d-6075-4540-8419-b896b711914d)
 
 2. Make your updates and commit them.
 
 * Click the pencil icon to edit the file. 
 
-![The How OASIS+ compares to OASIS Legacy page code in the GitHub view interface, with the edit symbol highlighted](https://github.com/GSA/oasis-plus/assets/147205892/7519d5e6-6933-4a9b-a4b4-1f8ae82eaa1e)
+![The OASIS+ homepage page code in the GitHub view interface, with the edit symbol highlighted]](https://github.com/GSA/oasis-plus/assets/147205892/3202a85e-bf73-4e15-aef7-281fca52f163)
 
-* Make your copy edits. In this case, we're changing "The OASIS+ family of contracts builds on the success of the OASIS and OASIS Small Business or OASIS SB contracts, offering federal agencies access to highly qualified contractors for their comprehensive and complex non-IT services solutions worldwide." to "The OASIS+ family of contracts builds on the success of the OASIS and **OASIS Small Business (OASIS SB)** contracts, offering federal agencies access to highly qualified contractors for their comprehensive and complex non-IT services solutions worldwide."
+* Make your copy edits. In this case, we're changing:
+
+         - Awards issued: OASIS+ contracts are planned to be released on a rolling basis throughout Q3 and Q4 FY 2024. Until we award contracts, it is not 
+           possible to buy services.
+         - Notice to proceed (ability to buy services): Estimated Q3 FY24.
+         - Solicitations open for on-ramping: FY25. They will be continuously open from that point forward. 
+
+to
+
+         - Estimated awards: Throughout Q3 and Q4 FY 2024
+         - Notice to Proceed (ability to buy services): Estimated Q3 and Q4 FY 2024
+         - Solicitations re-open for on-ramping: FY 2025
+
 
 * Commit your changes. After you make a change, you should see the "Commit changes" button become active.
 
