@@ -1,5 +1,3 @@
-**IN PROGRESS**
-
 ## GSA OASIS+ Resources
 
 ### Product framing
@@ -9,7 +7,8 @@
 * [Product goals](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Problem-framing#product-goals)
 * [User types](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Problem-framing#user-types)
 
-### Content
+
+### Content (placeholder - in progress)
 
 - [Style guide](https://github.com/GSA/smartpay-website/wiki/GSA-SmartPay%C2%AE-%7C-Style-Guide-for-the-Website-and-Training-Platform)
 - [Finding, editing, and adding content](https://github.com/GSA/smartpay-website/wiki/Finding,-editing,-and-adding-content)
@@ -27,5 +26,5 @@
 ### Design
 * [Design files](https://github.com/GSA/oasis-plus/wiki/Design-files) 
 
-### Code Review
+### Code Review (placeholder - in progress)
 * [PR review process](https://github.com/GSA/smartpay-website/wiki/Code-Review-(PR)-process)
