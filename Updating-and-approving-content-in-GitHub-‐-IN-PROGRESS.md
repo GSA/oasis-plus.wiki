@@ -188,6 +188,9 @@ In markdown, you'll be able to use a slightly simpler syntax:
 
 We're going to make a real change: some requested updates to the Announcements and upcoming dates area on the Buyers' Guide landing page, Sellers' Guide landing page, and homepage. In this scenario, we'll walk through how to make a single change as well as multiple changes. You should always commit your changes to a branch, never directly to staging. This allows changes to go through the proper review processes and In ensures your site remains functional.
 
+![A screenshot of the OASIS+ Buyers' Guide landing page.](https://github.com/GSA/oasis-plus/assets/147205892/c5a65af2-b70f-422f-a6f9-af96d42fae36)
+
+
 **Making a single change**
 
 1. Create a feature branch in staging for your changes. Name it something that will let everyone know what updates it contains, such as [yourname]-[briefdescriptionofupdates]. If your change is related to an issue on the GitHub board, add the number of that issue to the branch. You don't have to make an issue in the GitHub board for every code change, but we recommend it if it's something that's going to require back and forth discussion, so you can have an archive of your conversation.
