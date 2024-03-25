@@ -199,8 +199,9 @@ We're going to make a real change: some requested updates to the Announcements a
 
 2. Access your file: src > content > buyers-guide > index.mdx. 
 
-![Files and folders in a GitHub repository, with the buyers' guide folder highlighted](https://github.com/GSA/oasis-plus/assets/147205892/cb4eb7d5-3e63-4269-be64-df140b8dcd13)
+![Files and folders in a GitHub repository](https://github.com/GSA/oasis-plus/assets/147205892/f20663b4-238a-48f8-8f16-932ddec32751)
 
+![Files and folders in a GitHub repository, with the buyers' guide folder highlighted](https://github.com/GSA/oasis-plus/assets/147205892/cb4eb7d5-3e63-4269-be64-df140b8dcd13)
 
 ![Files and folders in a GitHub repository, with the index file highlighted](https://github.com/GSA/oasis-plus/assets/147205892/b86ff04d-6075-4540-8419-b896b711914d)
 
@@ -233,8 +234,40 @@ to
 
 4. Create your pull request. A pull request is a proposal to merge a set of changes from one branch into another; you're asking someone to review your changes and make them part of the staging branch. 
 
+![A list view of the pull request screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/9d13bb9c-9939-4703-ad7f-aee4c9b7b171)
 
-**Example 2: Making multiple changes on the same branch **
+Before you click the pull request button:
+
+* Note that you can scroll down to see exactly what you changed
+
+![View of code changes in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/7b15d043-5ee9-414f-b07a-6a2085cca933)
+
+* Add a description making it clear why you changed something
+* Assign reviewers; this is who will look at your changes and approve them
+
+![A detailed view of the pull request screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/8b4b7986-2735-4e12-8f73-1014fec1cdda)
+
+* Click Create pull request and wait for the checks to complete. When pages/build is complete, you can click the Details link and confirm your changes went through; you will have to navigate to the page you changed. 
+
+> ❗ These tests can fail. If you see an x, reach out to the Service Delivery team and we'll help you troubleshoot the issue.
+
+![A detailed view of the pull request review screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/b24ee537-9f07-4a33-910e-0ae7822a70e1)
+
+**Approving a single change**
+
+
+**Making multiple changes**
+
+
+
+**Merging branch to production **
+
+
+
+
+At this point, you want to add a description
+
+**Example 2: Making multiple changes **
 
 
 
