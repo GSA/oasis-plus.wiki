@@ -83,10 +83,8 @@ You may have noticed there are more folders here than sections of the website. T
 
 > ❗ We won't cover this here in detail, but markdown files aren't sufficient by themselves to create pages on the website. The markdown files need an astro `page` to go into. The [`pages` folder](https://github.com/GSA/oasis-plus/tree/staging/src/pages) is located in the `src` directory, and each `page` basically pulls in the markdown content and presents it as a webpage. You'll only need to worry about `pages` if you create an entirely new section of the website. If you create a new page in an existing section (e.g. `about`), the markdown page will automatically become a page on the site. **Note: Pages are more complicated than markdown files. We strongly advise consulting an engineer if you want to build a new page or modify a page beyond copy edits. **
 
-## Editing content
-Now that you know how to find content, here's how you make changes!
+## The anatomy of a content file
 
-### The anatomy of a content file
 As mentioned, most of the content on the site is in markdown format. Markdown is a simplified version of HTML. If you need a markdown refresher, you can always check out the [GitHub markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)!
 
 Markdown files are pretty straight-forward, but because some pages are built differently than others, the format might change slightly from file to file.
@@ -188,12 +186,10 @@ In markdown, you'll be able to use a slightly simpler syntax:
 
 ## Updating and approving content
 
-**Example 1: Making a single update. **
-
-Locate the page you wish to update in the repository. We're going to make a real change: some requested updates to the Announcements and upcoming dates area on the Buyers' Guide page.
+We're going to make a real change: some requested updates to the Announcements and upcoming dates area on the Buyers' Guide landing page, Sellers' Guide landing page, and homepage.
 
 
-1. Create a branch for your change. Name it something that will let everyone know what updates it contains. **ADD EXPLANATION HERE**
+1. Create a branch for your changes. Name it something that will let everyone know what updates it contains. **ADD EXPLANATION HERE**
 
 ![The branch list view in he GitHub interface](https://github.com/GSA/oasis-plus/assets/147205892/962fa480-aaab-4baa-b9c9-35f26291364e)
 
