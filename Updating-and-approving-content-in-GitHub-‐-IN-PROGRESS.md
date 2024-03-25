@@ -255,6 +255,7 @@ Before you click the pull request button:
 
 ![A detailed view of the pull request review screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/b24ee537-9f07-4a33-910e-0ae7822a70e1)
 
+
 **Approving a single change (reviewer)**
 
 The reviewer must be different than the person who makes the change.  
@@ -273,34 +274,51 @@ The reviewer must be different than the person who makes the change.
 
 ![View of the pull request review screen in GitHub focusing on the review text box.](https://github.com/GSA/oasis-plus/assets/147205892/4533575d-0664-4feb-9d77-c81dfa429b4f)
 
-**Example 2: Making multiple changes on the same branch**
+**Making multiple changes on the same branch**
 
 You do not need to create a new branch for every change. If you have multiple changes, especially if they are small or uncomplicated, commit them to a single branch. 
+
+* When you create a new branch for multiple updates, name it so that it encompasses all the changes you are making. This can be a very high-level or simple description; you can go into more description in the pull request.
+
+![View of the create branch modal in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/bc19b19c-9b00-4e1b-8f0d-c22f4b85f002)
+
+* The content updating process is the same as it is for a single change. When you are done committing a change to one page, go back into your branch on the Code page, make a change on another page, and commit it to the same branch. Then, follow the process above for merging your branch to staging. 
+
+![View of the Commit changes modal in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/9ba409fa-b3fb-4e99-8b57-cd9ccfcf1e38)
 
 
 **Merging to production (author, reviewer)**
 
 Now that the change has been made, it's time for the author to merge the branch from staging to production; they will do this by creating a new pull request, which the reviewer will then approve.
 
-1. Navigate to the Pull request tab in GitHub and click New pull request. On the Compare changes screen, ensure that base is set to main and compare is set to staging. Click Create pull request.
+**[Author]**
+
+1. Navigate to the Pull requests tab and click New pull request. 
+
+![View of the Pull requests screen in GitHub. ](https://github.com/GSA/oasis-plus/assets/147205892/23955f39-f300-4a4a-bb45-305018696fd2)
+
+2. On the Compare changes screen, ensure that base is set to main and compare is set to staging. Click Create pull request.
 
 ![View of the Compare changes screen in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/e529a3f7-6a17-4cc0-9c08-3d7de7813c78)
 
-2. Name your branch, indicating what you changed. We recommend using the format [your name]/[very brief explanation of changes]; this makes it easy to find and track your branch. Click Create new branch.
+3. Name your pull request: it can be as simple as "Merging from staging to main", since you've already indicated in your staging pull request what your changes are about. Provide a description — we recommend the following format:
 
-![View of the Create a branch screen in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/c6c3a25d-8caa-46e4-a36a-9b06a7237807)
+ Production release - [today's date and time]
+ - [brief description of changes]
 
+Assign a reviewer; this person must approve it before it will be merged into main. Click Create pull request.
 
+![View of the Open a pull request screen in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/58a03378-507a-4817-9291-e9df721d196c)
 
-***
+**[Reviewer]**
 
+3. Navigate to the approval page. 
 
-**Example 2: Making multiple changes on the same branch**
+![View of the branch approval page in GitHub indicating a review is required.](https://github.com/GSA/oasis-plus/assets/147205892/b0bb342b-b16d-4846-9f60-005024fa4d6e)
 
+4. Review what has changed, indicate approval, and submit your review. 
 
-
-
-
+![View of the branch approval page in GitHub showing the review changes modal.](https://github.com/GSA/oasis-plus/assets/147205892/82689988-c2e0-4b8a-899b-47178a6d8ad1)
 
 
 ## Conclusion
