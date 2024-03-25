@@ -175,16 +175,16 @@ In markdown, you'll be able to use a slightly simpler syntax:
 
 ## Updating and approving content
 
-### Summary - GO BACK TO THIS AFTER SPECCING OUT THE WHOLE PROCESS**
+### Summary 
 
 1. Create a branch to capture your changes.
 2. Find the content you need to update in the code repository.
 3. Make your copy, image, or document changes. For more complex updates, reach out to the engineering team. 
 4. Commit your changes to a staging branch preview and assign a reviewer. 
-5. If everything looks good, the reviewer will approve your changes and merge them to to main. 
-5. Changes will appear on website.
-
-[ADD IN DIAGRAM OF WORKFLOW]
+5. If everything looks good, the reviewer will approve your changes and merge them to staging. 
+6. Create a pull request to merge your branch into main (the production website) and assign a reviewer.
+7. If everything looks good, the reviewer will approve your changes and merge them to production.
+5. Changes will appear on the public-facing website.
 
 ### Making a change, getting it approved, and merging it to production
 
@@ -233,11 +233,7 @@ to
 
 ![The Commit changes modal in the GitHub edit interface](https://github.com/GSA/oasis-plus/assets/147205892/e6b0ac4d-b434-44bb-a0e4-ebcd3f0146e1)
 
-**4. Create your pull request.** A pull request is a proposal to merge a set of changes from one branch into another; you're asking someone to review your changes and make them part of the staging branch. 
-
-![A list view of the pull request screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/9d13bb9c-9939-4703-ad7f-aee4c9b7b171)
-
-Before you click the pull request button:
+**4. Create your pull request.** A pull request is a proposal to merge a set of changes from one branch into another; you're asking someone to review your changes and make them part of the staging branch. Before you click the pull request button:
 
 * Note that you can scroll down to see exactly what you changed
 
@@ -248,18 +244,20 @@ Before you click the pull request button:
 
 ![A detailed view of the pull request screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/8b4b7986-2735-4e12-8f73-1014fec1cdda)
 
-* Click Create pull request and wait for the checks to complete. When pages/build is complete, you can click the Details link and confirm your changes went through; you will have to navigate to the page you changed. 
+When you've done all that, click Create pull request and wait for the checks to complete. When pages/build is complete, you can click the Details link and confirm your changes went through; you will have to navigate to the page you changed. 
 
-> ❗ These tests can fail. If you see an x, reach out to the Service Delivery team and we'll help you troubleshoot the issue.
+![A list view of the pull request screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/9d13bb9c-9939-4703-ad7f-aee4c9b7b171)
 
 ![A detailed view of the pull request review screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/b24ee537-9f07-4a33-910e-0ae7822a70e1)
+
+> ❗ These tests can fail. If you see an x, reach out to the Service Delivery team and we'll help you troubleshoot the issue.
 
 
 ### Approving a change (reviewer)
 
 The reviewer must be different than the person who makes the change.  
 
-**1. Access the approval screen.** You can get there by clicking the link you receive in your email or find it in the Pull request tab. 
+**1. Access the review screen.** You can get there by clicking the link you receive in your email or find it in the Pull request tab. 
 
 ![View of the email notifying the approver that there is a pull request waiting for their approval.](https://github.com/GSA/oasis-plus/assets/147205892/dfa2034f-f894-4490-bfc1-e8f585f3dd3e)
 
@@ -268,13 +266,13 @@ The reviewer must be different than the person who makes the change.
 
 ![View of the pull request review screen in GitHub focusing on the code comparison.](https://github.com/GSA/oasis-plus/assets/147205892/ab7fdc38-1417-4e64-ace7-4b4acb635252)
 
-**3. Approve the changes.** Leave a comment indicating the changes are correct — this can be as simple as a thumbs-up or "approved" — Then approve the changes. 
+**3. Approve the changes.** Leave a comment indicating the changes are correct — this can be as simple as a thumbs-up or "approved" — then approve the changes. 
 
 ![View of the pull request review screen in GitHub focusing on the review text box.](https://github.com/GSA/oasis-plus/assets/147205892/4533575d-0664-4feb-9d77-c81dfa429b4f)
 
 ### Making multiple changes 
 
-You do not need to create a new branch for every change. If you have multiple changes, especially if they are small or uncomplicated, commit them to a single branch. 
+You do not need to create a new branch for every change. If you have multiple changes, especially if they are small or uncomplicated, it is more efficient to commit them to a single branch. 
 
 * When you create a new branch for multiple updates, name it so that it encompasses all the changes you are making. This can be a very high-level or simple description; you can go into more description in the pull request.
 
