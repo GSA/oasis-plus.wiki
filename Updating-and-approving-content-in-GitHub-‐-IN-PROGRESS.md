@@ -1,17 +1,6 @@
 ## What to know about updating plain text content
 Unlike many websites, this site doesn't have a conventional content management system; instead, it's built with a [static-site generator](https://en.wikipedia.org/wiki/Static_site_generator). There are advantages and disadvantages to this approach. On the one hand, static-site generation is simpler and more secure, with fewer moving parts (for one, it doesn't have a database). On the other hand, content is in plain-text files (usually in [markdown](https://en.wikipedia.org/wiki/Markdown) format), and can be difficult to find if you're not used to this type of codebase.
 
-## Summary - GO BACK TO THIS AFTER SPECCING OUT THE WHOLE PROCESS
-
-1. Create a branch to capture your changes.
-2. Find the content you need to update in the code repository.
-3. Make your copy, image, or document changes. For more complex updates, reach out to the engineering team. 
-4. Commit your changes to a staging branch preview and assign a reviewer. 
-5. If everything looks good, the reviewer will approve your changes and merge them to to main. 
-5. Changes will appear on website.
-
-[ADD IN DIAGRAM OF WORKFLOW]
-
 ## Finding content
 It's important to know where content lives in the file system, but if you just need to make a quick page edit, there's a cheat!
 
@@ -186,14 +175,25 @@ In markdown, you'll be able to use a slightly simpler syntax:
 
 ## Updating and approving content
 
+### Summary - GO BACK TO THIS AFTER SPECCING OUT THE WHOLE PROCESS**
+
+1. Create a branch to capture your changes.
+2. Find the content you need to update in the code repository.
+3. Make your copy, image, or document changes. For more complex updates, reach out to the engineering team. 
+4. Commit your changes to a staging branch preview and assign a reviewer. 
+5. If everything looks good, the reviewer will approve your changes and merge them to to main. 
+5. Changes will appear on website.
+
+[ADD IN DIAGRAM OF WORKFLOW]
+
+###Making a change, getting it approved, and merging it to production
+
 We're going to make a real change: some requested updates to the Announcements and upcoming dates area on the Buyers' Guide landing page, Sellers' Guide landing page, and homepage. In this scenario, we'll walk through how to make a single change as well as multiple changes. You should always commit your changes to a branch, never directly to staging. This allows changes to go through the proper review processes and In ensures your site remains functional.
 
 ![A screenshot of the OASIS+ Buyers' Guide landing page.](https://github.com/GSA/oasis-plus/assets/147205892/c5a65af2-b70f-422f-a6f9-af96d42fae36)
 
 
-** Example 1: Making a single change, getting it approved, and merging it to production**
-
-** Make the change (author)** 
+####Make the change (author)
 
 1. Create a feature branch in staging for your changes. Name it something that will let everyone know what updates it contains, such as [yourname]-[briefdescriptionofupdates]. If your change is related to an issue on the GitHub board, add the number of that issue to the branch. You don't have to make an issue in the GitHub board for every code change, but we recommend it if it's something that's going to require back and forth discussion, so you can have an archive of your conversation.
 
@@ -256,7 +256,7 @@ Before you click the pull request button:
 ![A detailed view of the pull request review screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/b24ee537-9f07-4a33-910e-0ae7822a70e1)
 
 
-**Approving a single change (reviewer)**
+####Approving a change (reviewer)
 
 The reviewer must be different than the person who makes the change.  
 
@@ -274,7 +274,7 @@ The reviewer must be different than the person who makes the change.
 
 ![View of the pull request review screen in GitHub focusing on the review text box.](https://github.com/GSA/oasis-plus/assets/147205892/4533575d-0664-4feb-9d77-c81dfa429b4f)
 
-**Making multiple changes on the same branch**
+####Making multiple changes 
 
 You do not need to create a new branch for every change. If you have multiple changes, especially if they are small or uncomplicated, commit them to a single branch. 
 
@@ -286,8 +286,7 @@ You do not need to create a new branch for every change. If you have multiple ch
 
 ![View of the Commit changes modal in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/9ba409fa-b3fb-4e99-8b57-cd9ccfcf1e38)
 
-
-**Merging to production (author, reviewer)**
+####Merging to production (author, reviewer)
 
 Now that the change has been made, it's time for the author to merge the branch from staging to production; they will do this by creating a new pull request, which the reviewer will then approve.
 
@@ -295,7 +294,7 @@ Now that the change has been made, it's time for the author to merge the branch 
 
 1. Navigate to the Pull requests tab and click New pull request. 
 
-![View of the Pull requests screen in GitHub. ](https://github.com/GSA/oasis-plus/assets/147205892/23955f39-f300-4a4a-bb45-305018696fd2)
+![View of the Pull requests screen in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/84f8e4ba-6e4a-45e2-b1bc-047dbbecda13)
 
 2. On the Compare changes screen, ensure that base is set to main and compare is set to staging. Click Create pull request.
 
@@ -314,11 +313,12 @@ Assign a reviewer; this person must approve it before it will be merged into mai
 
 3. Navigate to the approval page. 
 
-![View of the branch approval page in GitHub indicating a review is required.](https://github.com/GSA/oasis-plus/assets/147205892/b0bb342b-b16d-4846-9f60-005024fa4d6e)
+![View of the branch approval page in GitHub indicating a review is required.](https://github.com/GSA/oasis-plus/assets/147205892/ad8164d6-9e0c-4891-b64f-6b98883e7bdb)
+
 
 4. Review what has changed, indicate approval, and submit your review. 
 
-![View of the branch approval page in GitHub showing the review changes modal.](https://github.com/GSA/oasis-plus/assets/147205892/82689988-c2e0-4b8a-899b-47178a6d8ad1)
+![View of the branch approval page in GitHub showing the review changes modal.](https://github.com/GSA/oasis-plus/assets/147205892/7764a00c-7782-4820-9d88-18a6c893980f)
 
 
 ## Conclusion
