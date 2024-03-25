@@ -2,7 +2,7 @@
 Unlike many websites, this site doesn't have a conventional content management system; instead, it's built with a [static-site generator](https://en.wikipedia.org/wiki/Static_site_generator). There are advantages and disadvantages to this approach. On the one hand, static-site generation is simpler and more secure, with fewer moving parts (for one, it doesn't have a database). On the other hand, content is in plain-text files (usually in [markdown](https://en.wikipedia.org/wiki/Markdown) format), and can be difficult to find if you're not used to this type of codebase.
 
 ## Finding content
-It's important to know where content lives in the file system, but if you just need to make a quick page edit, there's a cheat!
+It's important to know where content lives in the file system, but if you just need to make a quick page edit, there's a cheat! Note: you should always create a branch to capture your changes before making an update. Do not push directly to staging. 
 
 ### The cheat 😏
 Let's say you want to make a change on an existing page, for example _About OASIS+_. You can select a line of text from that page (try to use text unique to that page).
@@ -186,20 +186,20 @@ In markdown, you'll be able to use a slightly simpler syntax:
 
 [ADD IN DIAGRAM OF WORKFLOW]
 
-###Making a change, getting it approved, and merging it to production
+### Making a change, getting it approved, and merging it to production
 
 We're going to make a real change: some requested updates to the Announcements and upcoming dates area on the Buyers' Guide landing page, Sellers' Guide landing page, and homepage. In this scenario, we'll walk through how to make a single change as well as multiple changes. You should always commit your changes to a branch, never directly to staging. This allows changes to go through the proper review processes and In ensures your site remains functional.
 
 ![A screenshot of the OASIS+ Buyers' Guide landing page.](https://github.com/GSA/oasis-plus/assets/147205892/c5a65af2-b70f-422f-a6f9-af96d42fae36)
 
 
-####Make the change (author)
+#### Make the change (author)
 
-1. Create a feature branch in staging for your changes. Name it something that will let everyone know what updates it contains, such as [yourname]-[briefdescriptionofupdates]. If your change is related to an issue on the GitHub board, add the number of that issue to the branch. You don't have to make an issue in the GitHub board for every code change, but we recommend it if it's something that's going to require back and forth discussion, so you can have an archive of your conversation.
+**1. Create a feature branch in staging for your changes.** Name it something that will let everyone know what updates it contains, such as [yourname]-[briefdescriptionofupdates]. If your change is related to an issue on the GitHub board, add the number of that issue to the branch. You don't have to make an issue in the GitHub board for every code change, but we recommend it if it's something that's going to require back and forth discussion, so you can have an archive of your conversation.
 
 ![The branch list view in he GitHub interface](https://github.com/GSA/oasis-plus/assets/147205892/962fa480-aaab-4baa-b9c9-35f26291364e)
 
-2. Access your file: src > content > buyers-guide > index.mdx. 
+**2. Access the file you need to update. **In this case, it is src > content > buyers-guide > index.mdx. 
 
 ![Files and folders in a GitHub repository](https://github.com/GSA/oasis-plus/assets/147205892/f20663b4-238a-48f8-8f16-932ddec32751)
 
@@ -207,9 +207,8 @@ We're going to make a real change: some requested updates to the Announcements a
 
 ![Files and folders in a GitHub repository, with the index file highlighted](https://github.com/GSA/oasis-plus/assets/147205892/b86ff04d-6075-4540-8419-b896b711914d)
 
-3. Make your updates and commit them to your branch.
+**3. Make your updates and commit them to your branch.**
 
-* Click the pencil icon to edit the file. 
 
 ![The  buyers' guide code in the GitHub view interface, with the edit symbol highlighted](https://github.com/GSA/oasis-plus/assets/147205892/3202a85e-bf73-4e15-aef7-281fca52f163)
 
@@ -234,7 +233,7 @@ to
 
 ![The Commit changes modal in the GitHub edit interface](https://github.com/GSA/oasis-plus/assets/147205892/e6b0ac4d-b434-44bb-a0e4-ebcd3f0146e1)
 
-4. Create your pull request. A pull request is a proposal to merge a set of changes from one branch into another; you're asking someone to review your changes and make them part of the staging branch. 
+**4. Create your pull request.** A pull request is a proposal to merge a set of changes from one branch into another; you're asking someone to review your changes and make them part of the staging branch. 
 
 ![A list view of the pull request screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/9d13bb9c-9939-4703-ad7f-aee4c9b7b171)
 
@@ -256,25 +255,24 @@ Before you click the pull request button:
 ![A detailed view of the pull request review screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/b24ee537-9f07-4a33-910e-0ae7822a70e1)
 
 
-####Approving a change (reviewer)
+#### Approving a change (reviewer)
 
 The reviewer must be different than the person who makes the change.  
 
-1. Click the link you receive in your email (you can also find this in the Pull request tab in GitHub). 
+**1. Access the approval screen.** You can get there by clicking the link you receive in your email or find it in the Pull request tab. 
 
 ![View of the email notifying the approver that there is a pull request waiting for their approval.](https://github.com/GSA/oasis-plus/assets/147205892/dfa2034f-f894-4490-bfc1-e8f585f3dd3e)
 
-![View of the pull request review screen in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/f18fc2b7-7101-4c8d-8c75-23107ca0d1de)
 
-2. Review the changes to ensure they are correct. 
+**2. Review the changes to ensure they are correct. **
 
 ![View of the pull request review screen in GitHub focusing on the code comparison.](https://github.com/GSA/oasis-plus/assets/147205892/ab7fdc38-1417-4e64-ace7-4b4acb635252)
 
-3. Leave a comment indicating the changes are correct — this can be as simple as a thumbs-up or "approved" — and approve the changes. 
+**3. Approve the changes.** Leave a comment indicating the changes are correct — this can be as simple as a thumbs-up or "approved" — Then approve the changes. 
 
 ![View of the pull request review screen in GitHub focusing on the review text box.](https://github.com/GSA/oasis-plus/assets/147205892/4533575d-0664-4feb-9d77-c81dfa429b4f)
 
-####Making multiple changes 
+#### Making multiple changes 
 
 You do not need to create a new branch for every change. If you have multiple changes, especially if they are small or uncomplicated, commit them to a single branch. 
 
@@ -286,21 +284,21 @@ You do not need to create a new branch for every change. If you have multiple ch
 
 ![View of the Commit changes modal in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/9ba409fa-b3fb-4e99-8b57-cd9ccfcf1e38)
 
-####Merging to production (author, reviewer)
+#### Merging to production (author, reviewer)
 
 Now that the change has been made, it's time for the author to merge the branch from staging to production; they will do this by creating a new pull request, which the reviewer will then approve.
 
 **[Author]**
 
-1. Navigate to the Pull requests tab and click New pull request. 
+**1. Create a new pull request.** Navigate to the Pull requests tab and click New pull request. 
 
 ![View of the Pull requests screen in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/84f8e4ba-6e4a-45e2-b1bc-047dbbecda13)
 
-2. On the Compare changes screen, ensure that base is set to main and compare is set to staging. Click Create pull request.
+**2. Ensure you're pushing from staging to main.** On the Compare changes screen, ensure that base is set to main and compare is set to staging. Click Create pull request.
 
 ![View of the Compare changes screen in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/e529a3f7-6a17-4cc0-9c08-3d7de7813c78)
 
-3. Name your pull request: it can be as simple as "Merging from staging to main", since you've already indicated in your staging pull request what your changes are about. Provide a description — we recommend the following format:
+**3. Name describe, and assign a reviewer for your pull request. **it can be as simple as "Merging from staging to main", since you've already indicated in your staging pull request what your changes are about. Provide a description — we recommend the following format:
 
  Production release - [today's date and time]
  - [brief description of changes]
@@ -311,12 +309,12 @@ Assign a reviewer; this person must approve it before it will be merged into mai
 
 **[Reviewer]**
 
-3. Navigate to the approval page. 
+**3. Navigate to the approval page. **
 
 ![View of the branch approval page in GitHub indicating a review is required.](https://github.com/GSA/oasis-plus/assets/147205892/ad8164d6-9e0c-4891-b64f-6b98883e7bdb)
 
 
-4. Review what has changed, indicate approval, and submit your review. 
+**4. Review what has changed, indicate approval, and submit your review. **
 
 ![View of the branch approval page in GitHub showing the review changes modal.](https://github.com/GSA/oasis-plus/assets/147205892/7764a00c-7782-4820-9d88-18a6c893980f)
 
