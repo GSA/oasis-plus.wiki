@@ -2,7 +2,7 @@
 Unlike many websites, this site doesn't have a conventional content management system; instead, it's built with a [static-site generator](https://en.wikipedia.org/wiki/Static_site_generator). There are advantages and disadvantages to this approach. On the one hand, static-site generation is simpler and more secure, with fewer moving parts (for one, it doesn't have a database). On the other hand, content is in plain-text files (usually in [markdown](https://en.wikipedia.org/wiki/Markdown) format), and can be difficult to find if you're not used to this type of codebase.
 
 ## Finding content
-It's important to know where content lives in the file system, but if you just need to make a quick page edit, there's a cheat! Note: you should always create a branch to capture your changes before making an update. Do not push directly to staging. 
+It's important to know where content lives in the file system, but if you just need to make a quick page edit, there's a cheat! Note: you should always create a branch to capture your changes before making an update. Do not push directly to staging: this allows changes to go through the proper review processes and ensures your site remains functional.
 
 ### The cheat 😏
 Let's say you want to make a change on an existing page, for example _About OASIS+_. You can select a line of text from that page (try to use text unique to that page).
@@ -188,7 +188,7 @@ In markdown, you'll be able to use a slightly simpler syntax:
 
 ### Making a change, getting it approved, and merging it to production
 
-We're going to make a real change: some requested updates to the Announcements and upcoming dates area on the Buyers' Guide landing page, Sellers' Guide landing page, and homepage. In this scenario, we'll walk through how to make a single change as well as multiple changes. You should always commit your changes to a branch, never directly to staging. This allows changes to go through the proper review processes and In ensures your site remains functional.
+We're going to make a real change: some requested updates to the Announcements and upcoming dates area on the Buyers' Guide landing page, Sellers' Guide landing page, and homepage. In this scenario, we'll walk through how to make a single change as well as multiple changes. You should always commit your changes to a branch, never directly to staging. This allows changes to go through the proper review processes and ensures your site remains functional.
 
 ![A screenshot of the OASIS+ Buyers' Guide landing page.](https://github.com/GSA/oasis-plus/assets/147205892/c5a65af2-b70f-422f-a6f9-af96d42fae36)
 
