@@ -2,7 +2,7 @@
 Unlike many websites, this site doesn't have a conventional content management system; instead, it's built with a [static-site generator](https://en.wikipedia.org/wiki/Static_site_generator). There are advantages and disadvantages to this approach. On the one hand, static-site generation is simpler and more secure, with fewer moving parts (for one, it doesn't have a database). On the other hand, content is in plain-text files (usually in [markdown](https://en.wikipedia.org/wiki/Markdown) format), and can be difficult to find if you're not used to this type of codebase.
 
 ## Finding content
-It's important to know where content lives in the file system, but if you just need to make a quick page edit, there's a cheat! Note: you should always create a branch to capture your changes before making an update. Do not push directly to staging: this allows changes to go through the proper review processes and ensures your site remains functional.
+It's important to know where content lives in the file system, but if you just need to make a quick page edit, there's a cheat! Note: you should always create a branch to capture your changes before making an update. Do not push directly to staging. Creating a branch allows changes to go through the proper review processes and ensures your site remains functional.
 
 ### The cheat 😏
 Let's say you want to make a change on an existing page, for example _About OASIS+_. You can select a line of text from that page (try to use text unique to that page).
@@ -109,6 +109,14 @@ All current pages have the front matter described above. In the future, you may 
 #### Page copy 
 
 **COME BACK TO THIS with more abstracted example**
+
+**Content management outliers** 
+
+There are a few areas where updating content means an additional step or awareness beyond just updating markdown. 
+
+* NAV
+* NAICS codes
+https://gsa-tts.slack.com/archives/D05HNR2U41J/p1710789691983629
 
 
 ### Images
