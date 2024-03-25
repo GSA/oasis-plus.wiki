@@ -3,14 +3,14 @@ Unlike many websites, this site doesn't have a conventional content management s
 
 ## Summary - GO BACK TO THIS AFTER SPECCING OUT THE WHOLE PROCESS
 
-1. Find the content you need to update in the code repository.
-2. Make your copy, image, or document changes. For more complex updates, reach out to the engineering team. 
-3. Commit your changes to a branch preview and assign a reviewer. 
-4. If everything looks good, the reviewer will approve your changes and merge them to to main. 
+1. Create a branch to capture your changes.
+2. Find the content you need to update in the code repository.
+3. Make your copy, image, or document changes. For more complex updates, reach out to the engineering team. 
+4. Commit your changes to a staging branch preview and assign a reviewer. 
+5. If everything looks good, the reviewer will approve your changes and merge them to to main. 
 5. Changes will appear on website.
 
 [ADD IN DIAGRAM OF WORKFLOW]
-
 
 ## Finding content
 It's important to know where content lives in the file system, but if you just need to make a quick page edit, there's a cheat!
@@ -186,14 +186,15 @@ In markdown, you'll be able to use a slightly simpler syntax:
 
 ## Updating and approving content
 
-We're going to make a real change: some requested updates to the Announcements and upcoming dates area on the Buyers' Guide landing page, Sellers' Guide landing page, and homepage.
+We're going to make a real change: some requested updates to the Announcements and upcoming dates area on the Buyers' Guide landing page, Sellers' Guide landing page, and homepage. In this scenario, we'll walk through how to make a single change as well as multiple changes. You should always commit your changes to a branch, never directly to staging. This allows changes to go through the proper review processes and In ensures your site remains functional.
 
+**Making a single change**
 
-1. Create a branch for your changes. Name it something that will let everyone know what updates it contains. **ADD EXPLANATION HERE**
+1. Create a feature branch in staging for your changes. Name it something that will let everyone know what updates it contains, such as [yourname]-[briefdescriptionofupdates]. If your change is related to an issue on the GitHub board, add the number of that issue to the branch. You don't have to make an issue in the GitHub board for every code change, but we recommend it if it's something that's going to require back and forth discussion, so you can have an archive of your conversation.
 
 ![The branch list view in he GitHub interface](https://github.com/GSA/oasis-plus/assets/147205892/962fa480-aaab-4baa-b9c9-35f26291364e)
 
-2. Access your file. 
+2. Access your file: src > content > buyers-guide > index.mdx. 
 
 ![Files and folders in a GitHub repository, with the buyers' guide folder highlighted](https://github.com/GSA/oasis-plus/assets/147205892/cb4eb7d5-3e63-4269-be64-df140b8dcd13)
 
@@ -204,12 +205,11 @@ We're going to make a real change: some requested updates to the Announcements a
 
 * Click the pencil icon to edit the file. 
 
-![The  buyers' guide code in the GitHub view interface, with the edit symbol highlighted]](https://github.com/GSA/oasis-plus/assets/147205892/3202a85e-bf73-4e15-aef7-281fca52f163)
+![The  buyers' guide code in the GitHub view interface, with the edit symbol highlighted](https://github.com/GSA/oasis-plus/assets/147205892/3202a85e-bf73-4e15-aef7-281fca52f163)
 
 * Make your copy edits. In this case, we're changing:
 
-         - Awards issued: OASIS+ contracts are planned to be released on a rolling basis throughout Q3 and Q4 FY 2024. Until we award contracts, it is not 
-           possible to buy services.
+         - Awards issued: OASIS+ contracts are planned to be released on a rolling basis throughout Q3 and Q4 FY 2024. Until we award contracts, it is not possible to buy services.
          - Notice to proceed (ability to buy services): Estimated Q3 FY24.
          - Solicitations open for on-ramping: FY25. They will be continuously open from that point forward. 
 
@@ -220,17 +220,15 @@ to
          - Solicitations re-open for on-ramping: FY 2025
 
 
-* Commit your changes. After you make a change, you should see the "Commit changes" button become active.
+* Commit your changes. After you make a change, you should see the "Commit changes" button become active. By committing your changes, you're recording them to a file so they can be merged into staging. 
 
 ![The buyers' guide landing page code in the GitHub edit interface](https://github.com/GSA/oasis-plus/assets/147205892/89c48cd7-b11e-411d-9337-4cf0a56a4971)
 
-* When the Commit changes modal appears, the branch you're working in should be pre-selected.
+* When the Commit changes modal appears, the branch you're working in should be pre-selected. Update the Commit message to indicate what you've changed; again, this is for you or anyone else looking at the change to know what was changed right away. If your change requires more details, fill out the Extended description area (you generally do not need to fill this out for simple content changes). 
 
 ![The Commit changes modal in the GitHub edit interface](https://github.com/GSA/oasis-plus/assets/147205892/e6b0ac4d-b434-44bb-a0e4-ebcd3f0146e1)
 
-
-
-![The Commit changes modal](https://github.com/GSA/oasis-plus/assets/147205892/5b874632-1aaa-4db1-a22b-6399cc41327e)
+4. Create your pull request. A pull request is a proposal to merge a set of changes from one branch into another; you're asking someone to review your changes and make them part of the staging branch. 
 
 
 **Example 2: Making multiple changes on the same branch **
