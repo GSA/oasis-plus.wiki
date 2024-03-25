@@ -119,7 +119,7 @@ All current pages have the front matter described above. In the future, you may 
 
 #### Page copy 
 
-COME BACK TO THIS with more abstracted example
+**COME BACK TO THIS with more abstracted example**
 
 
 ### Images
@@ -191,7 +191,9 @@ We're going to make a real change: some requested updates to the Announcements a
 ![A screenshot of the OASIS+ Buyers' Guide landing page.](https://github.com/GSA/oasis-plus/assets/147205892/c5a65af2-b70f-422f-a6f9-af96d42fae36)
 
 
-**Making a single change**
+** Example 1: Making a single change, getting it approved, and merging it to production**
+
+** Make the change (author)** 
 
 1. Create a feature branch in staging for your changes. Name it something that will let everyone know what updates it contains, such as [yourname]-[briefdescriptionofupdates]. If your change is related to an issue on the GitHub board, add the number of that issue to the branch. You don't have to make an issue in the GitHub board for every code change, but we recommend it if it's something that's going to require back and forth discussion, so you can have an archive of your conversation.
 
@@ -253,21 +255,48 @@ Before you click the pull request button:
 
 ![A detailed view of the pull request review screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/b24ee537-9f07-4a33-910e-0ae7822a70e1)
 
-**Approving a single change**
+**Approving a single change (reviewer)**
+
+The reviewer must be different than the person who makes the change.  
+
+1. Click the link you receive in your email (you can also find this in the Pull request tab in GitHub). 
+
+![View of the email notifying the approver that there is a pull request waiting for their approval.](https://github.com/GSA/oasis-plus/assets/147205892/dfa2034f-f894-4490-bfc1-e8f585f3dd3e)
+
+![View of the pull request review screen in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/f18fc2b7-7101-4c8d-8c75-23107ca0d1de)
+
+2. Review the changes to ensure they are correct. 
+
+![View of the pull request review screen in GitHub focusing on the code comparison.](https://github.com/GSA/oasis-plus/assets/147205892/ab7fdc38-1417-4e64-ace7-4b4acb635252)
+
+3. Leave a comment indicating the changes are correct — this can be as simple as a thumbs-up or "approved" — and approve the changes. 
+
+![View of the pull request review screen in GitHub focusing on the review text box.](https://github.com/GSA/oasis-plus/assets/147205892/4533575d-0664-4feb-9d77-c81dfa429b4f)
+
+**Example 2: Making multiple changes on the same branch**
+
+You do not need to create a new branch for every change. If you have multiple changes, especially if they are small or uncomplicated, commit them to a single branch. 
 
 
-**Making multiple changes**
+**Merging to production (author, reviewer)**
+
+Now that the change has been made, it's time for the author to merge the branch from staging to production; they will do this by creating a new pull request, which the reviewer will then approve.
+
+1. Navigate to the Pull request tab in GitHub and click New pull request. On the Compare changes screen, ensure that base is set to main and compare is set to staging. Click Create pull request.
+
+![View of the Compare changes screen in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/e529a3f7-6a17-4cc0-9c08-3d7de7813c78)
+
+2. Name your branch, indicating what you changed. We recommend using the format [your name]/[very brief explanation of changes]; this makes it easy to find and track your branch. Click Create new branch.
+
+![View of the Create a branch screen in GitHub.](https://github.com/GSA/oasis-plus/assets/147205892/c6c3a25d-8caa-46e4-a36a-9b06a7237807)
 
 
 
-**Merging branch to production **
+***
 
 
+**Example 2: Making multiple changes on the same branch**
 
-
-At this point, you want to add a description
-
-**Example 2: Making multiple changes **
 
 
 
