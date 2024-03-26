@@ -108,9 +108,12 @@ All current pages have the front matter described above. In the future, you may 
 
 #### Page copy 
 
-Some items 
+You will update page copy by editing the markdown in the file. Here's an example of what a page looks like on the front and back end. 
 
-**COME BACK TO THIS with more abstracted example**
+<img width="1286" alt="View of the Buyers' Guide page landing page focused on the Alerts section" src="https://github.com/GSA/oasis-plus/assets/147205892/3b629147-7ab2-41a8-8a74-f2a7b490c55f">
+
+<img width="1185" alt="View of the Buyers' Guide landing page code in GitHub, focused on the Alerts section" src="https://github.com/GSA/oasis-plus/assets/147205892/55a68d39-6f51-4fa4-8787-c8bccead2256">
+
 
 **Content management outliers** 
 
@@ -376,7 +379,7 @@ Well done on building a more accessible, streamlined, and user-friendly website!
 
 **Additional resources**
 
-* [Markdown Cheatsheet (GitHub)](Markdown Cheatsheet)
+* [Markdown Cheatsheet (GitHub)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Pull requests (GitHub)](https://docs.github.com/en/pull-requests)
 
 _Adapted from "[Finding, editing, and adding content](https://github.com/GSA/smartpay-website/wiki/Finding,-editing,-and-adding-content)"._
