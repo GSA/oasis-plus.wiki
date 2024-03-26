@@ -177,8 +177,6 @@ or
 
 ![Person drawing a chart showing data.](https://github.com/GSA/oasis-plus/assets/147205892/ded0c82c-b255-4252-854e-c7c350394925)
 
-**NEEDS UPDATING**
-
 Some images require processing, either because they're part of a component or for other programmatic reasons. Those images need to be imported into the page or component, and the syntax for that looks like this:
 
 `import gsa_logo from '@assets/images/gsa-logo.svg'`
@@ -193,29 +191,17 @@ You probably won't need to add many photos in this location (and they'll be more
 
 ### Documents
 
-Documents (like PDFs) are similar to images, except all of them will be in the `public` folder. If you need to add or replace a PDF or other document, you'll find it in the `files` directory:
+Right now, there are no documents hosted on the OASIS+ website. If you did, the organization would likely follow some version of this structure:
 
 - 📁 `public`
   - 📁 `files`
+    - 📁 `[name of document grouping]`
 
-There's additional organization in this folder, which helps both you (as content manager) and the user (because, for example, audits will publish to a URL path that confirms they are, in fact, audits: `/files/audits/2020-hud-travel.pdf`)
+If you were to link to a document in the markdown, it would follow this format:
 
-- 📁 `public`
-  - 📁 `files`
-    - 📁 `audits`
-    - 📁 `policies`
-    - 📁 `publications`
-    - 📁 `smartbulletins`
+`[Name of document [PDF, 2 pages]](/files/name of document grouping/name of document.pdf)`
 
 Try to keep your files and folders organized! It will help you find, update, and remove files down the road!
-
-Because some PDFs are linked from button-styled elements, they require a component to furnish the link. It will look something like this:
-
-`<LinkButton link="files/audits/2020-sec-travel.pdf" text="View full audit [PDF, 50 pages]" />`
-
-In markdown, you'll be able to use a slightly simpler syntax:
-
-`[Chip and PIN/Signature Cards [PDF, 2 pages]](/files/publications/publications-chip-pin-signature-cards.pdf)`
 
 > ❗ Try to use a consistent format for file names. Starting with a year, for example, helps organize the files in the repository, making them easier to find and more intuitive for users. Avoid spaces in your file names, and try to only keep the most recent and relevant version of the document (replace and old version with a new version instead of keeping both, if you can). Come up with a simple naming format for the team that works for you and for users, or adopt the filename format we've used so far.
 
