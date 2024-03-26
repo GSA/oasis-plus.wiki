@@ -9,7 +9,7 @@ Let's say you want to make a change on an existing page, for example _About OASI
 
 ![A screenshot of GSA OASIS+ page, with the text About OASIS+ and the highlighted line This suite of contracts](https://github.com/GSA/oasis-plus/assets/147205892/b79f96c5-251a-4d45-bba8-70383437ba8c)
 
-In this example, I copied the text `This suite of contracts'. I can then use the GitHub search with that text (wrapped in quotes) to find the file that contains it.
+In this example, I copied the text `This suite of contracts combines'. I can then use the GitHub search with that text (wrapped in quotes) to find the file that contains it.
 
 > ❗ When you search, make sure to wrap the text in quotes and select `Search in this repository`.
 
