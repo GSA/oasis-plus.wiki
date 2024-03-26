@@ -116,21 +116,21 @@ Some items
 
 There are a few areas where updating content means an additional or different step beyond just updating text in markdown. We've highlighted these areas below.
 
-* **Homepage, Contact, and Events & training** 
+**Homepage, Contact, and Events & training** 
 
 The Homepage, Contact, and Events & training files are located in the src > pages folder (not in the content sub-folder) like other pages. The file names are contact.astro, events-training.astro, and index.astro.
 
 <img width="1186" alt="View of the GitHub folder structure" src="https://github.com/GSA/oasis-plus/assets/147205892/16085a49-4a5b-41cd-96a2-318187db23e4">
 
-* **Research contract features — in-page navigation** 
+**Research contract features — in-page navigation** 
 
-The Research contract features page has in-page navigation. Adding text with an <h2> treatment (## in markdown) will add that text as an item in the navigation.  
+The Research contract features page has in-page navigation. Adding text with an h2 treatment ("##" in markdown) means that text is automatically added as an item in the navigation.  
 
 <img width="1279" alt="View of the Research the OASIS+ contract features page" src="https://github.com/GSA/oasis-plus/assets/147205892/e6feebae-814d-4e50-bba7-30ee9ad52353">
 
 <img width="1163" alt="View of the Research the OASIS+ contract features page lines of code on the edit screen in GitHub. " src="https://github.com/GSA/oasis-plus/assets/147205892/87f0cb63-34c0-4c1a-840b-4c021daf6b8b">
 
-* **NAICS codes by domain**
+**NAICS codes by domain**
 
 On the [NAICS codes by domain](https://www.gsa.gov/oasis-plus/about/domains-labor-categories/naics-codes/) page, there is a table displaying the NAICS codes by domain. Those are pulled dynamically from a file called > naics_codes_by_domain.yaml. If you want to update the table, you must update it through that file. 
 
@@ -153,13 +153,17 @@ Under `public`, you'll find a folder called `images`.
 Once you add an image to the `images` folder, look at the existing code to figure out how to place that image in the relevant page. Depending on the page, it will look something like:
 
 **HTML page**
-`<img src="/images/gsa-smartpay-logo_thumb.svg" alt="GSA SmartPay Logo with GSA star logo, SmartPay, and Supporting your mission" />`
+`<img src="/images/buyers/acq-planning-image.svg" alt="Two people examining a diagram." />`
+
+![Two people examining a diagram.](https://github.com/GSA/oasis-plus/assets/147205892/731c654b-e057-4f07-8ef6-84b36b858f4c)
 
 or
 
 **Markdown page**
 
-`![Silver charge card with the words Tax advantage and numbers 1234 5678 9012 3456 and the name John Smith, with a car and buildings in the background](/images/silver-card.png)`
+`! <ContentListItem header="Market research (content coming soon)" img_src="images/buyers/market-research-image.svg" img_alt="Person drawing a chart showing data.">
+
+![Person drawing a chart showing data.](https://github.com/GSA/oasis-plus/assets/147205892/ded0c82c-b255-4252-854e-c7c350394925)
 
 Some images require processing, either because they're part of a component or for other programmatic reasons. Those images need to be imported into the page or component, and the syntax for that looks like this:
 
@@ -272,16 +276,18 @@ to
 
 ![A detailed view of the pull request screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/8b4b7986-2735-4e12-8f73-1014fec1cdda)
 
-When you've done all that, click Create pull request and wait for the checks to complete. When pages/build is complete, you can click the Details link and confirm your changes went through; you will have to navigate to the page you changed. 
+* When you've done all that, click Create pull request and wait for the checks to complete. When pages/build is complete, you can click the Details link and confirm your changes went through; you will have to navigate to the page you changed. 
 
 ![A list view of the pull request screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/9d13bb9c-9939-4703-ad7f-aee4c9b7b171)
 
+
 ![A detailed view of the pull request review screen in GitHub](https://github.com/GSA/oasis-plus/assets/147205892/b24ee537-9f07-4a33-910e-0ae7822a70e1)
+
 
 > ❗ These tests can fail. If you see an x, reach out to the Service Delivery team and we'll help you troubleshoot the issue.
 
 
-### Approving a change (reviewer)
+### Approve the change (reviewer)
 
 The reviewer must be different than the person who makes the change.  
 
