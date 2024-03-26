@@ -108,7 +108,7 @@ All current pages have the front matter described above. In the future, you may 
 
 #### Page copy 
 
-You will update page copy by editing the markdown in the file. Here's an example of what a page looks like on the front and back end. 
+You can update page copy by editing the markdown in the file. Here's an example of what a page looks like on the front and back end. 
 
 <img width="1286" alt="View of the Buyers' Guide page landing page focused on the Alerts section" src="https://github.com/GSA/oasis-plus/assets/147205892/3b629147-7ab2-41a8-8a74-f2a7b490c55f">
 
