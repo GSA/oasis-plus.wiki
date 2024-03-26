@@ -115,7 +115,7 @@ You will update page copy by editing the markdown in the file. Here's an example
 <img width="1185" alt="View of the Buyers' Guide landing page code in GitHub, focused on the Alerts section" src="https://github.com/GSA/oasis-plus/assets/147205892/55a68d39-6f51-4fa4-8787-c8bccead2256">
 
 
-</ br>
+
 **Content management outliers** 
 
 There are a few areas where updating content means an additional or different step beyond just updating text in markdown. We've highlighted these areas below.
