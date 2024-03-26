@@ -70,7 +70,7 @@ So if you want to edit a line of text on the How OASIS+ compares to OASIS Legacy
 ### The other folders...
 You may have noticed there are more folders here than sections of the website. That's because some folders have content that supports other content e.g.,`nav` contains a file that drives the website's navigation.
 
-> ❗ We won't cover this here in detail, but markdown files aren't sufficient by themselves to create pages on the website. The markdown files need an astro `page` to go into. The [`pages` folder](https://github.com/GSA/oasis-plus/tree/staging/src/pages) is located in the `src` directory, and each `page` basically pulls in the markdown content and presents it as a webpage. You'll only need to worry about `pages` if you create an entirely new section of the website. If you create a new page in an existing section (e.g. `about`), the markdown page will automatically become a page on the site. **Note: Pages are more complicated than markdown files. We strongly advise consulting an engineer if you want to build a new page or modify a page beyond copy edits. **
+> ❗ We won't cover this here in detail, but markdown files aren't sufficient by themselves to create pages on the website. The markdown files need an astro `page` to go into. The [`pages` folder](https://github.com/GSA/oasis-plus/tree/staging/src/pages) is located in the `src` directory, and each `page` basically pulls in the markdown content and presents it as a webpage. You'll only need to worry about `pages` if you create an entirely new section of the website. If you create a new page in an existing section (e.g. `about`), the markdown page will automatically become a page on the site. **Note: New pages are more complicated than markdown files. We strongly advise consulting an engineer if you want to build a new page or modify a page beyond copy edits. **
 
 ## The anatomy of a content file
 
@@ -362,5 +362,10 @@ One of the benefits of working this close to the code is that you're encouraged 
 Because GitHub keeps a record of every change to the website, you don't need to worry as much about keeping track of the changes you made (for the purposes of FOIA, etc.). GitHub will track all of your changes, making it relatively easy to revert back to a previous version. Your repository is open to the public, so interested people can track the changes you're making, and even add issues or pull requests to help improve the website! And because most of your content is in markdown now, you can more easily migrate it to a different codebase in the future, if you choose to.
 
 Well done on building a more accessible, streamlined, and user-friendly website! 👏 And remember, the GSA Service Delivery team is here to help you if you ever get stuck!
+
+**Additional resources**
+
+* [Markdown Cheatsheet (GitHub)](Markdown Cheatsheet)
+* [Pull requests (GitHub)](https://docs.github.com/en/pull-requests)
 
 _Adapted from "[Finding, editing, and adding content](https://github.com/GSA/smartpay-website/wiki/Finding,-editing,-and-adding-content)"._
