@@ -70,7 +70,7 @@ So if you want to edit a line of text on the How OASIS+ compares to OASIS Legacy
 ### The other folders...
 You may have noticed there are more folders here than sections of the website. That's because some folders have content that supports other content e.g.,`nav` contains a file that drives the website's navigation.
 
-> ❗ We won't cover this here in detail, but markdown files aren't sufficient by themselves to create pages on the website. The markdown files need an astro `page` to go into. The [`pages` folder](https://github.com/GSA/oasis-plus/tree/staging/src/pages) is located in the `src` directory, and each `page` basically pulls in the markdown content and presents it as a webpage. You'll only need to worry about `pages` if you create an entirely new section of the website. If you create a new page in an existing section (e.g. `about`), the markdown page will automatically become a page on the site. **Note: New pages are more complicated than markdown files. We strongly advise consulting an engineer if you want to build a new page or modify a page beyond copy edits. **
+> ❗ We won't cover this here in detail, but markdown files aren't sufficient by themselves to create pages on the website. The markdown files need an astro `page` to go into. The [`pages` folder](https://github.com/GSA/oasis-plus/tree/staging/src/pages) is located in the `src` directory, and each `page` basically pulls in the markdown content and presents it as a webpage. You'll only need to worry about `pages` if you create an entirely new section of the website. If you create a new page in an existing section (e.g. `about`), the markdown page will automatically become a page on the site. Note: New pages are more complicated than markdown files. We advise consulting an engineer if you want to build a new page.
 
 ## The anatomy of a content file
 
@@ -115,6 +115,7 @@ You will update page copy by editing the markdown in the file. Here's an example
 <img width="1185" alt="View of the Buyers' Guide landing page code in GitHub, focused on the Alerts section" src="https://github.com/GSA/oasis-plus/assets/147205892/55a68d39-6f51-4fa4-8787-c8bccead2256">
 
 
+</ br>
 **Content management outliers** 
 
 There are a few areas where updating content means an additional or different step beyond just updating text in markdown. We've highlighted these areas below.
