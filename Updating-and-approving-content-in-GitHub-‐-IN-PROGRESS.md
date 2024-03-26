@@ -126,7 +126,12 @@ The Homepage, Contact, and Events & training files are located in the src > page
 
 The Research contract features page has in-page navigation. Adding text with an h2 treatment ("##" in markdown) means that text is automatically added as an item in the navigation.  
 
+**Front end view of in-page navigation**
+
 <img width="1279" alt="View of the Research the OASIS+ contract features page" src="https://github.com/GSA/oasis-plus/assets/147205892/e6feebae-814d-4e50-bba7-30ee9ad52353">
+
+
+**Back end view of in-page navigation**
 
 <img width="1163" alt="View of the Research the OASIS+ contract features page lines of code on the edit screen in GitHub. " src="https://github.com/GSA/oasis-plus/assets/147205892/87f0cb63-34c0-4c1a-840b-4c021daf6b8b">
 
@@ -134,7 +139,11 @@ The Research contract features page has in-page navigation. Adding text with an 
 
 On the [NAICS codes by domain](https://www.gsa.gov/oasis-plus/about/domains-labor-categories/naics-codes/) page, there is a table displaying the NAICS codes by domain. Those are pulled dynamically from a file called > naics_codes_by_domain.yaml. If you want to update the table, you must update it through that file. 
 
+**Front end view of NAICS codes table**
+
 <img width="1155" alt="View of the OASIS+ NAICS Codes webpage" src="https://github.com/GSA/oasis-plus/assets/147205892/468280e7-6b16-4e54-9b9a-041f3fd3c326">
+
+**Back end view of NAICS codes table - naics_codes_by_domain.yaml**
 
 <img width="1191" alt="View of the NAICS Codes code in GitHub" src="https://github.com/GSA/oasis-plus/assets/147205892/5241a2ba-47c3-4440-882a-54e0bb1bc2f5">
 
@@ -161,9 +170,11 @@ or
 
 **Markdown page**
 
-`! <ContentListItem header="Market research (content coming soon)" img_src="images/buyers/market-research-image.svg" img_alt="Person drawing a chart showing data.">
+`<ContentListItem header="Market research (content coming soon)" img_src="images/buyers/market-research-image.svg" img_alt="Person drawing a chart showing data.">`
 
 ![Person drawing a chart showing data.](https://github.com/GSA/oasis-plus/assets/147205892/ded0c82c-b255-4252-854e-c7c350394925)
+
+**NEEDS UPDATING**
 
 Some images require processing, either because they're part of a component or for other programmatic reasons. Those images need to be imported into the page or component, and the syntax for that looks like this:
 
