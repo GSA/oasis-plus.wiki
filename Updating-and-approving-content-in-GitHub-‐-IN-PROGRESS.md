@@ -78,7 +78,7 @@ As mentioned, most of the content on the site is in markdown format. Markdown is
 
 Markdown files are pretty straight-forward, but because some pages are built differently than others, the format might change slightly from file to file.
 
-#### Front matter
+### Front matter
 Markdown files begin with "front matter". Front matter is essentially content metadata. It can also contain elements that might need specific styling or formatting, or content that is used in other places (such as the `meta` description, which is used by search engines).
 
 Front matter looks like this:
@@ -106,7 +106,7 @@ Here's what they do:
 
 All current pages have the front matter described above. In the future, you may have pages with different types of front matter.
 
-#### Page copy 
+### Page copy 
 
 You can update page copy by editing the markdown in the file. Here's an example of what a page looks like on the front and back end. 
 
