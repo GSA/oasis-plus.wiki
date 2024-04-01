@@ -1,3 +1,29 @@
+# Table of Contents
+
+***
+
+[What to know about updating plain text content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#what-to-know-about-updating-plain-text-content)
+
+[Finding content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#finding-content)
+- [The cheat](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#the-cheat-)
+- [Content structure](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#content-structure)
+- [The `src` folder](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#the-src-folder)
+- [The `content` folder](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#the-content-folder)
+
+[The anatomy of a content file](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#the-anatomy-of-a-content-file)
+- [Front matter](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#front-matter)
+- [Page copy](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#page-copy)
+- [Images](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#images)
+- [Documents](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#documents)
+
+
+[Updating and approving content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#updating-and-approving-content)
+- [Summary](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#summary)
+- [Making a change, getting it approved, and merging it to production] (https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#making-a-change-getting-it-approved-and-merging-it-to-production)
+
+[Conclusion](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#conclusion)
+
+
 ## What to know about updating plain text content
 Unlike many websites, this site doesn't have a conventional content management system; instead, it's built with a [static-site generator](https://en.wikipedia.org/wiki/Static_site_generator). There are advantages and disadvantages to this approach. On the one hand, static-site generation is simpler and more secure, with fewer moving parts (for one, it doesn't have a database). On the other hand, content is in plain-text files (usually in [markdown](https://en.wikipedia.org/wiki/Markdown) format), and can be difficult to find if you're not used to this type of codebase.
 
@@ -152,7 +178,7 @@ On the [NAICS codes by domain](https://www.gsa.gov/oasis-plus/about/domains-labo
 <img width="1191" alt="View of the NAICS Codes code in GitHub" src="https://github.com/GSA/oasis-plus/assets/147205892/5241a2ba-47c3-4440-882a-54e0bb1bc2f5">
 
 
-### Images
+### Adding and updating images
 
 Most of the images you add will be placed in the `public` folder. That folder is at the `root` level, which just means you don't need to open another folder to get to it. If you want to add or change an image on the site, this will (almost always) be your go-to place. 
 
@@ -190,7 +216,7 @@ Because those images need to be processed, imported, or otherwise programmatical
 
 You probably won't need to add many photos in this location (and they'll be more complicated to use if you do), but you might need to replace an image in this location. So there it is!
 
-### Documents
+### Adding and updating documents
 
 Right now, there are no documents hosted on the OASIS+ website. If you did, the organization would likely follow some version of this structure:
 
