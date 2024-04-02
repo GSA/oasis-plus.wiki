@@ -10,7 +10,7 @@
 
 ### Content 
 
-- [Style guide - needs updates](https://github.com/GSA/smartpay-website/wiki/GSA-SmartPay%C2%AE-%7C-Style-Guide-for-the-Website-and-Training-Platform)
+- [Style guide - needs updates](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Style-Guide)
 - [Updating and approving content in GitHub](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub)
   - [What to know about updating plain text content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#what-to-know-about-updating-plain-text-content)
   - [Finding content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#finding-content)
