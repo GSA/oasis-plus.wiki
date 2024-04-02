@@ -132,7 +132,7 @@ Here's what they do:
 
 All current pages have the front matter described above. In the future, you may have pages with different types of front matter.
 
-### Page copy 
+### Updating page copy 
 
 You can update page copy by editing the markdown in the file. Here's an example of what a page looks like on the front and back end. 
 
