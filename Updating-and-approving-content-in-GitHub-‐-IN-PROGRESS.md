@@ -239,9 +239,9 @@ Try to keep your files and folders organized! It will help you find, update, and
 1. Create a branch to capture your changes.
 2. Find the content you need to update in the code repository.
 3. Make your copy, image, or document changes. For more complex updates, reach out to the engineering team. 
-4. Commit your changes to a staging branch preview and assign a reviewer. 
+4. Commit your changes to a staging branch preview, create a pull request to merge your branch changes to the staging branch, then and assign a reviewer to review your changes,
 5. If everything looks good, the reviewer will approve your changes and merge them to staging. 
-6. Create a pull request to merge your branch into main (the production website) and assign a reviewer.
+6. Create a pull request to merge your branch into main (the production website) and assign a reviewer. Create a pull request to merge staging into main (the production website) and assign a reviewer. Ensure final QA is completed on staging before merging to production. All changes require a product owner's approval before merging to production.
 7. If everything looks good, the reviewer will approve your changes and merge them to production.
 5. Changes will appear on the public-facing website.
 
