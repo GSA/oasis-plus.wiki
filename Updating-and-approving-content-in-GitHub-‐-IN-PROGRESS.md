@@ -25,7 +25,7 @@
 
 
 ## What to know about updating plain text content
-Unlike many websites, this site doesn't have a conventional content management system; instead, it's built with a [static-site generator](https://en.wikipedia.org/wiki/Static_site_generator). There are advantages and disadvantages to this approach. On the one hand, static-site generation is simpler and more secure, with fewer moving parts (for one, it doesn't have a database). On the other hand, content is in plain-text files (usually in [markdown](https://en.wikipedia.org/wiki/Markdown) format), and can be difficult to find if you're not used to this type of codebase.
+Unlike many websites, this site doesn't have a conventional content management system; instead, it's built with a [static-site generator](https://en.wikipedia.org/wiki/Static_site_generator). There are advantages and disadvantages to this approach. On the one hand, static-site generation is simpler and more secure, with fewer moving parts (for one, it doesn't have a database). It's rather difficult to break anything on the website itself; the workflow via GitHub is set up to allow you to make changes without unintentionally breaking something on the production website. On the other hand, content is in plain-text files (usually in [markdown](https://en.wikipedia.org/wiki/Markdown) format), and can be difficult to find if you're not used to this type of codebase. 
 
 ## Finding content
 It's important to know where content lives in the file system, but if you just need to make a quick page edit, there's a cheat! Note: you should always create a branch to capture your changes before making an update. Do not push directly to staging. Creating a branch allows changes to go through the proper review processes and ensures your site remains functional.
@@ -388,7 +388,7 @@ Assign a reviewer; this person must approve it before it will be merged into mai
 
 You're doing a great job! Congratulations for making it this far! 🎉 🍾 
 
-We understand that there's _a lot_ going on here, but it's not as complicated as it might seem. As mentioned, this codebase is actually _less_ complex than what many teams are used to working with, but you're exposed to more of the underlying code than when using a conventional content management system. Thankfully, it's rather difficult to break anything on the website itself! The workflow via GitHub is set up to allow you to make changes without unintentionally breaking something on the production website. 
+We understand that there's _a lot_ going on here, but it's not as complicated as it might seem. As mentioned, this codebase is actually _less_ complex than what many teams are used to working with, but you're exposed to more of the underlying code than when using a conventional content management system. Again: it's rather difficult to break anything on the website itself! The workflow via GitHub is set up to allow you to make changes without unintentionally breaking something on the production website. 
 
 One of the benefits of working this close to the code is that you're encouraged to think about your content structure, organization, metadata, and other aspects of your content that are often overlooked when working with a WYSIWYG ("What you see is what you get") editor in a content management system. Working with your content in markdown encourages editors to think about heading structure, descriptive link text, `alt` text, and other important considerations for accessibility, among other things.
 
