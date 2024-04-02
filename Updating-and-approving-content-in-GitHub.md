@@ -2,26 +2,26 @@
 
 ***
 
-[What to know about updating plain text content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#what-to-know-about-updating-plain-text-content)
+[What to know about updating plain text content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#what-to-know-about-updating-plain-text-content)
 
-[Finding content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#finding-content)
-- [The cheat](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#the-cheat-)
-- [Content structure](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#content-structure)
-- [The `src` folder](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#the-src-folder)
-- [The `content` folder](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#the-content-folder)
+[Finding content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#finding-content)
+- [The cheat](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#the-cheat-)
+- [Content structure](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#content-structure)
+- [The `src` folder](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#the-src-folder)
+- [The `content` folder](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#the-content-folder)
 
 [The anatomy of a content file](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#the-anatomy-of-a-content-file)
-- [Front matter](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#front-matter)
-- [Updating page copy](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#page-copy)
-- [Updating images](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#images)
-- [Updating documents](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#documents)
+- [Front matter](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#front-matter)
+- [Updating page copy](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#updating-page-copy)
+- [Updating images](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#adding-and-updating-images)
+- [Updating documents](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#adding-and-updating-documents)
 
 
-[A step-by-step guide to updating and approving content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#updating-and-approving-content)
-- [Summary](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#summary)
-- [Making a change, getting it approved, and merging it to production](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#making-a-change-getting-it-approved-and-merging-it-to-production)
+[A step-by-step guide to updating and approving content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#updating-and-approving-content)
+- [Summary](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#summary)
+- [Making a change, getting it approved, and merging it to production](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#making-a-change-getting-it-approved-and-merging-it-to-production)
 
-[Conclusion](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub-%E2%80%90-IN-PROGRESS#conclusion)
+[Conclusion](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#conclusion)
 
 
 ## What to know about updating plain text content
