@@ -331,6 +331,12 @@ The reviewer must be different than the person who makes the change.
 
 ![View of the pull request review screen in GitHub focusing on the review text box.](https://github.com/GSA/oasis-plus/assets/147205892/4533575d-0664-4feb-9d77-c81dfa429b4f)
 
+**4. Merge the changes to staging.** Delete the branch, since we don't need it anymore.
+
+<img width="785" alt="View of the merge pull request screen in GitHub." src="https://github.com/GSA/oasis-plus/assets/147205892/80d7263c-8a2a-434e-8e20-2ddbb921f224">
+
+<img width="781" alt="View of the merge pull request screen in GitHub, focusing on the pull request success message." src="https://github.com/GSA/oasis-plus/assets/147205892/34a57b56-b389-4c38-8d00-a5c8f94804e2">
+
 ### Making multiple changes 
 
 You do not need to create a new branch for every change. If you have multiple changes, especially if they are small or uncomplicated, it is more efficient to commit them to a single branch. 
