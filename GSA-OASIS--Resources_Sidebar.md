@@ -36,6 +36,3 @@
  
 ### Design
 * [Design files](https://github.com/GSA/oasis-plus/wiki/Design-files) 
-
-### Code Review (placeholder - in progress)
-* [PR review process](https://github.com/GSA/smartpay-website/wiki/Code-Review-(PR)-process)
