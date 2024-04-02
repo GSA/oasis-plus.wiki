@@ -17,7 +17,7 @@
 - [Updating documents](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#adding-and-updating-documents)
 
 
-[A step-by-step guide to updating and approving content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#updating-and-approving-content)
+[A step-by-step guide to updating and approving content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#a-step-by-step-guide-to-updating-and-approving-content)
 - [Summary](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#summary)
 - [Making a change, getting it approved, and merging it to production](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#making-a-change-getting-it-approved-and-merging-it-to-production)
 
