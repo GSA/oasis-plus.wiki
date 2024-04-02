@@ -8,7 +8,7 @@
 * [User types](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Problem-framing#user-types)
 
 
-### Content (in progress)
+### Content 
 
 - [Style guide - needs updates](https://github.com/GSA/smartpay-website/wiki/GSA-SmartPay%C2%AE-%7C-Style-Guide-for-the-Website-and-Training-Platform)
 - [Updating and approving content in GitHub](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub)
