@@ -19,13 +19,12 @@ We heard that the clearest opportunities at OASIS+ right now are:
 - Ensure the Professional Services team can sustain the website and content
 In order to tackle these opportunities, and in recognition of technical constraints as GSA completes the migration from Drupal 7, to 9, to 10, we’d focus on a phased approach with this project:
 
-## Phase 1:
+## Phase 1
 User research to understand user types, goals, pain points, and scenarios in which they would use this website.
 Content strategy to understand existing OASIS content and assist with developing new OASIS+ content.
 Technical discovery to see what is possible in Drupal 9.
 
-## Phase 2:
-
+## Phase 2
 After we complete Phase 1, collectively, we’ll revisit this proposal and add additional details for Phase 2, which will likely include:
 - Tree sorting to develop information architecture.
 - Prototyping and usability testing to iterate with users on information architecture, design, and content. 
