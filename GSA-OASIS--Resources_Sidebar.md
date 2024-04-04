@@ -10,7 +10,7 @@
 
 ### Content 
 
-- [Style guide - in progress](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide)
+- [Content style guide - in progress](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide)
 - [Updating and approving content in GitHub](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub)
   - [What to know about updating plain text content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#what-to-know-about-updating-plain-text-content)
   - [Finding content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#finding-content)
