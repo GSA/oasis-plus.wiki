@@ -27,7 +27,7 @@
     - [Summary](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#summary)
     - [Making a change, getting it approved, and merging it to production](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#making-a-change-getting-it-approved-and-merging-it-to-production)
   - [Conclusion](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#conclusion)
-* [Additional Content Resources](https://github.com/GSA/oasis-plus/wiki/Additional-Content-Resources)
+- [Additional Content Resources](https://github.com/GSA/oasis-plus/wiki/Additional-Content-Resources)
 
 ### User Research
 * [User research](https://github.com/GSA/oasis-plus/wiki/User-Research)
