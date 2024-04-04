@@ -1,10 +1,10 @@
 # Table of Contents
 
 * [Purpose](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#purpose)	
-* [Principles and Best Practices](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#principles-and-best-practices)	
+* [Principles and best practices](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#principles-and-best-practices)	
 * [Voice and tone](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#voice-and-tone)		
 * [Mechanics](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#mechanics)	
-* [Additional Resources](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#additional-resources)	
+* [Related resources](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#additional-resources)	
 
 ## Purpose
 
@@ -18,7 +18,7 @@ This style guide should be reviewed biannually by a centralized content team, br
 
 This is a living document. Its purpose and content should evolve with the needs of the agency, its audiences, and the world at large.
 
-## Principles and Best Practices
+## Principles and best practices
 
 ### Principles
 
