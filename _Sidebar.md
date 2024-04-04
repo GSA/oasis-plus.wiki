@@ -24,8 +24,8 @@
 ## **Design**
 
 * [Design files](https://github.com/GSA/oasis-plus/wiki/Design-files#design-files)
-** [Page templates](https://github.com/GSA/oasis-plus/wiki/Design-files#page-templates)
-** [Graphics](https://github.com/GSA/oasis-plus/wiki/Design-files#graphics)
-** [Illustrations](https://github.com/GSA/oasis-plus/wiki/Design-files#illustrations)
-** [OASIS+ logos](https://github.com/GSA/oasis-plus/wiki/Design-files#oasis-logos)
-** [Domain logos](https://github.com/GSA/oasis-plus/wiki/Design-files#domain-logos)
+**[Page templates](https://github.com/GSA/oasis-plus/wiki/Design-files#page-templates)
+**[Graphics](https://github.com/GSA/oasis-plus/wiki/Design-files#graphics)
+**[Illustrations](https://github.com/GSA/oasis-plus/wiki/Design-files#illustrations)
+**[OASIS+ logos](https://github.com/GSA/oasis-plus/wiki/Design-files#oasis-logos)
+**[Domain logos](https://github.com/GSA/oasis-plus/wiki/Design-files#domain-logos)
