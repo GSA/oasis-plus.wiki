@@ -1,4 +1,4 @@
-## GSA OASIS+ Resources - IN PROGRESS
+## GSA OASIS+ Resources
 
 ### Product framing
 
