@@ -125,7 +125,7 @@ Users have specific needs; we want to lean into a specific part of our voice dep
 ## Mechanics
 Reference the [GSA Web Style Guide](https://insite.gsa.gov/employee-resources/communications/websites/content-and-style/gsa-web-style-guide/written-style?check_logged_in=1) for guidance regarding spelling, grammar, punctuation, and other types of formatting. 
 
-## Additional Resources
+## Related Resources
 * [GSA Web Style Guide](https://insite.gsa.gov/employee-resources/communications/websites/content-and-style/gsa-web-style-guide/written-style?check_logged_in=1)
 * [18F Content Guide](https://content-guide.18f.gov/our-style/)
 * [Writing for the Web - 2023 (created for OASIS+)](https://docs.google.com/presentation/d/10_3X7_YApgvZiazzDsNpoieMJuW1gLvcQMYPpQk1lqo/edit#slide=id.g291f704b939_0_474)
