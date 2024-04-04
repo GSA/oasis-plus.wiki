@@ -1,10 +1,10 @@
 # Table of Contents
 
-* Purpose	
-* Principles and Best Practices	
-* Voice and tone		
-* Mechanics	
-* Additional Resources	
+* [Purpose](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#purpose)	
+* [Principles and Best Practices](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#principles-and-best-practices)	
+* [https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#voice-and-tone](Voice and tone)		
+* [Mechanics](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#mechanics)	
+* [Additional Resources](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#additional-resources)	
 
 ## Purpose
 
@@ -93,20 +93,15 @@ By building empathy for audiences, voice and tone help create messaging that goe
 ### Voice
 In addition to the voice and tone outlined in the [18F Content Style guide](https://content-guide.18f.gov/our-style/style-guides/), we are:
 
-* **Forward-leaning**
-** “We want to partner with you and your capabilities.”
+* **Forward-leaning** “We want to partner with you and your capabilities.”
 
-* **Kind**
-** “What will be the most helpful?”
+* **Kind** “What will be the most helpful?”
 
-* **Easy**
-** “We built this with you in mind.”
+* **Easy** “We built this with you in mind.”
 
-* **Knowledgeable** 
-** “We have a tool or resource for that.”
+* **Knowledgeable** “We have a tool or resource for that.”
 
-* **Responsible **
-** “You will be supported throughout the process – your success is ours.”
+* **Responsible ** “You will be supported throughout the process – your success is ours.”
 
 We are never:
 * Rude
@@ -136,3 +131,4 @@ Reference the [GSA Web Style Guide](https://insite.gsa.gov/employee-resources/co
 * [Writing for the Web - 2023 (created for OASIS+)](https://docs.google.com/presentation/d/10_3X7_YApgvZiazzDsNpoieMJuW1gLvcQMYPpQk1lqo/edit#slide=id.g291f704b939_0_474)
 * [OASIS+ | User Types](https://docs.google.com/document/d/1EHZ9VC8EYNmiELccY2u3gcqeGNYlyE7iaFX64sGIrDQ/edit#heading=h.lxom7wt30c5x)
 * [OASIS+ Content Style Guide Workshop](https://app.mural.co/t/gsa6/m/gsa6/1697475453193/47f844761f8c349ec35aefff3c7292a73dae3017?sender=ua29dcfac56c607a671431954)
+* [OASIS+ Content Governance Guidelines](https://docs.google.com/presentation/d/1f2m3yvKSDGoLn_Azequxsa8-paCIJ4_Nes1GRwkDJQE/edit#slide=id.g25d0f392b67_0_155)
