@@ -20,6 +20,7 @@
 ## **Content**
 
 * [Content Style Guide](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide)
+* [Updating and approving content in GitHub](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub)
 * [Additional Content Resources](https://github.com/GSA/oasis-plus/wiki/Additional-Content-Resources)
 
 
