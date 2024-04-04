@@ -24,7 +24,9 @@ User research to understand user types, goals, pain points, and scenarios in whi
 Content strategy to understand existing OASIS content and assist with developing new OASIS+ content.
 Technical discovery to see what is possible in Drupal 9.
 
-## Phase 2: After we complete Phase 1, collectively, we’ll revisit this proposal and add additional details for Phase 2, which will likely include:
+## Phase 2:
+
+After we complete Phase 1, collectively, we’ll revisit this proposal and add additional details for Phase 2, which will likely include:
 - Tree sorting to develop information architecture.
 - Prototyping and usability testing to iterate with users on information architecture, design, and content. 
 - Site launch.
