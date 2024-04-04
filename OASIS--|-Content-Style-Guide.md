@@ -74,7 +74,7 @@ Using white space allows you to reduce noise by visually separating information.
 
 **Regularly evaluate and consolidate content**
 
-**Perform content audits as outlined in the [Content Governance Guidelines](https://docs.google.com/presentation/d/1f2m3yvKSDGoLn_Azequxsa8-paCIJ4_Nes1GRwkDJQE/edit#slide=id.g25d0f392b67_0_155) and ask: **
+**Perform content audits as outlined in the [Content Governance Guidelines](https://docs.google.com/presentation/d/1f2m3yvKSDGoLn_Azequxsa8-paCIJ4_Nes1GRwkDJQE/edit#slide=id.g25d0f392b67_0_155) and ask:**
 * Does this content align with the guidelines outlined in the OASIS+ Content Style Guide? 
 * Is this content still relevant and accurate? 
 * Does this content need its own page? 
