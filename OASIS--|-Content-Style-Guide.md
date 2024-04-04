@@ -2,7 +2,7 @@
 
 * [Purpose](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#purpose)	
 * [Principles and Best Practices](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#principles-and-best-practices)	
-* [https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#voice-and-tone](Voice and tone)		
+* [Voice and tone](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#voice-and-tone)		
 * [Mechanics](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#mechanics)	
 * [Additional Resources](https://github.com/GSA/oasis-plus/wiki/OASIS--%7C-Content-Style-Guide#additional-resources)	
 
@@ -93,15 +93,15 @@ By building empathy for audiences, voice and tone help create messaging that goe
 ### Voice
 In addition to the voice and tone outlined in the [18F Content Style guide](https://content-guide.18f.gov/our-style/style-guides/), we are:
 
-* **Forward-leaning** “We want to partner with you and your capabilities.”
+* **Forward-leaning** - “We want to partner with you and your capabilities.”
 
-* **Kind** “What will be the most helpful?”
+* **Kind** - “What will be the most helpful?”
 
-* **Easy** “We built this with you in mind.”
+* **Easy** - “We built this with you in mind.”
 
-* **Knowledgeable** “We have a tool or resource for that.”
+* **Knowledgeable** - “We have a tool or resource for that.”
 
-* **Responsible ** “You will be supported throughout the process – your success is ours.”
+* **Responsible** - “You will be supported throughout the process – your success is ours.”
 
 We are never:
 * Rude
