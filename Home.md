@@ -1,5 +1,3 @@
-**DRAFT - 3.14.24**
-
 # Principles
 Our working principles are based largely on those of [18F](https://18f.gsa.gov/), GSA's technology and design consultancy for the U.S. Government.
 
