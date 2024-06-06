@@ -15,6 +15,10 @@
 * [User Research](https://github.com/GSA/oasis-plus/wiki/User-Research#user-research)
 * [Discovery (Aug - Oct 2023)](https://github.com/GSA/oasis-plus/wiki/User-Research#discovery-aug---oct-2023)
 * [Information Architecture (IA) / Tree testing (Oct 2023)](https://github.com/GSA/oasis-plus/wiki/User-Research#information-architecture-ia--tree-testing-oct-2023)
+* [Service Delivery - Continuous Research (OASIS+)](https://docs.google.com/presentation/d/1M1N_SLgmf4kj_6ijA8JglQx70aKxNKR2luY39btL7fk/edit#slide=id.g1e11397fe4b_0_0)
+* [Service Delivery - Continuous Research Training Part II: Recommendations (presentation) (OASIS+)](https://docs.google.com/presentation/d/1FQ3FHzq8rhKZrAgGAR9uTsVqXsIvUjMbRfpQ_kQ6mV8/edit#slide=id.g2c99f17c802_0_4)
+* [OASIS+ Continuous Research Training Part II: Recommendations (video) (2024-06-06 11:08 GMT-5)](https://drive.google.com/file/d/10fjlHyxp7CDT8Kw45pfF0LqnmVoGhr4-/view)
+
 * [MVP usability testing (Feb 2024)](https://github.com/GSA/oasis-plus/wiki/User-Research#mvp-usability-testing-feb-2024)
 
 ## **Content**
