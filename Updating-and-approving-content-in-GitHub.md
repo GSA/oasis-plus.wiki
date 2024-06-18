@@ -20,6 +20,9 @@
 [A step-by-step guide to updating and approving content](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#a-step-by-step-guide-to-updating-and-approving-content)
 - [Summary](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#summary)
 - [Making a change, getting it approved, and merging it to production](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#making-a-change-getting-it-approved-and-merging-it-to-production)
+- [Recorded training](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#recorded-training)
+
+
 
 [Conclusion](https://github.com/GSA/oasis-plus/wiki/Updating-and-approving-content-in-GitHub#conclusion)
 
@@ -383,7 +386,7 @@ Assign a reviewer; this person must approve it before it will be merged into mai
 
 ![View of the branch approval page in GitHub showing the review changes modal.](https://github.com/GSA/oasis-plus/assets/147205892/7764a00c-7782-4820-9d88-18a6c893980f)
 
-Video training:
+## Recorded training:
 * [OASIS+ Content Management Training (GitHub) - Part 1](https://drive.google.com/file/d/1_mJIOPDIAokh6DCxR0n4tnMEKhg62jnw/view?usp=sharing)
 * [OASIS+ Content Management Training (GitHub) - Part 2](https://drive.google.com/file/d/1yooxSD-Hkdpm9whofz0xq7OaK52uXZyh/view?usp=sharing)
 
